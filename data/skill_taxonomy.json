@@ -1,0 +1,231 @@
+{
+  "categories": [
+    "Programming Languages",
+    "Web Development",
+    "Database Systems",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Data Science",
+    "Deep Learning",
+    "Cloud Computing",
+    "Software Development",
+    "Tools and Frameworks",
+    "Communication Skills"
+  ],
+  "skills": [
+    {
+      "name": "Python",
+      "category": "Programming Languages",
+      "aliases": ["python", "python3", "py", "python 3"],
+      "type": "technical",
+      "resources": [
+        {"title": "Official Python Tutorial", "url": "https://docs.python.org/3/tutorial/"},
+        {"title": "Real Python Guides", "url": "https://realpython.com/"}
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "category": "Programming Languages",
+      "aliases": ["javascript", "js", "es6", "ecmascript"],
+      "type": "technical",
+      "resources": [
+        {"title": "MDN JavaScript Guide", "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"},
+        {"title": "JavaScript.info", "url": "https://javascript.info/"}
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "category": "Programming Languages",
+      "aliases": ["typescript", "ts"],
+      "type": "technical",
+      "resources": [
+        {"title": "TypeScript Handbook", "url": "https://www.typescriptlang.org/docs/handbook/intro.html"}
+      ]
+    },
+    {
+      "name": "Java",
+      "category": "Programming Languages",
+      "aliases": ["java", "core java", "jdk"],
+      "type": "technical",
+      "resources": [
+        {"title": "Oracle Java Tutorials", "url": "https://docs.oracle.com/javase/tutorial/"}
+      ]
+    },
+    {
+      "name": "C++",
+      "category": "Programming Languages",
+      "aliases": ["c++", "cpp", "c plus plus"],
+      "type": "technical",
+      "resources": [
+        {"title": "cppreference", "url": "https://en.cppreference.com/w/"}
+      ]
+    },
+    {
+      "name": "SQL",
+      "category": "Database Systems",
+      "aliases": ["sql", "structured query language", "t-sql", "pl/sql"],
+      "type": "technical",
+      "resources": [
+        {"title": "SQLBolt Interactive Lessons", "url": "https://sqlbolt.com/"},
+        {"title": "Mode SQL Tutorial", "url": "https://mode.com/sql-tutorial/"}
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Database Systems",
+      "aliases": ["postgresql", "postgres", "psql"],
+      "type": "technical",
+      "resources": [
+        {"title": "PostgreSQL Documentation", "url": "https://www.postgresql.org/docs/"}
+      ]
+    },
+    {
+      "name": "MySQL",
+      "category": "Database Systems",
+      "aliases": ["mysql"],
+      "type": "technical",
+      "resources": [
+        {"title": "MySQL Tutorial", "url": "https://dev.mysql.com/doc/"}
+      ]
+    },
+    {
+      "name": "MongoDB",
+      "category": "Database Systems",
+      "aliases": ["mongodb", "mongo", "nosql"],
+      "type": "technical",
+      "resources": [
+        {"title": "MongoDB University", "url": "https://learn.mongodb.com/"}
+      ]
+    },
+    {
+      "name": "React",
+      "category": "Web Development",
+      "aliases": ["react", "reactjs", "react.js"],
+      "type": "technical",
+      "resources": [
+        {"title": "React Official Docs", "url": "https://react.dev/learn"}
+      ]
+    },
+    {
+      "name": "HTML/CSS",
+      "category": "Web Development",
+      "aliases": ["html", "html5", "css", "css3", "tailwind", "tailwind css"],
+      "type": "technical",
+      "resources": [
+        {"title": "MDN Web Docs", "url": "https://developer.mozilla.org/en-US/docs/Learn"}
+      ]
+    },
+    {
+      "name": "Node.js",
+      "category": "Web Development",
+      "aliases": ["node.js", "nodejs", "node", "express", "expressjs"],
+      "type": "technical",
+      "resources": [
+        {"title": "Node.js Learn", "url": "https://nodejs.org/en/learn"}
+      ]
+    },
+    {
+      "name": "FastAPI",
+      "category": "Web Development",
+      "aliases": ["fastapi", "fast api", "rest api", "restful api"],
+      "type": "technical",
+      "resources": [
+        {"title": "FastAPI Official Tutorial", "url": "https://fastapi.tiangolo.com/tutorial/"}
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "category": "Machine Learning",
+      "aliases": ["machine learning", "ml", "scikit-learn", "sklearn", "supervised learning", "unsupervised learning"],
+      "type": "technical",
+      "resources": [
+        {"title": "Scikit-learn User Guide", "url": "https://scikit-learn.org/stable/user_guide.html"},
+        {"title": "Google Machine Learning Crash Course", "url": "https://developers.google.com/machine-learning/crash-course"}
+      ]
+    },
+    {
+      "name": "Deep Learning",
+      "category": "Deep Learning",
+      "aliases": ["deep learning", "dl", "neural networks", "pytorch", "tensorflow", "keras", "cnn", "rnn", "transformers"],
+      "type": "technical",
+      "resources": [
+        {"title": "PyTorch Tutorials", "url": "https://pytorch.org/tutorials/"},
+        {"title": "DeepLearning.AI", "url": "https://www.deeplearning.ai/"}
+      ]
+    },
+    {
+      "name": "NLP",
+      "category": "Artificial Intelligence",
+      "aliases": ["nlp", "natural language processing", "text mining", "spacy", "nltk", "tfidf", "tf-idf", "llm", "generative ai"],
+      "type": "technical",
+      "resources": [
+        {"title": "Hugging Face NLP Course", "url": "https://huggingface.co/learn/nlp-course"}
+      ]
+    },
+    {
+      "name": "Data Analysis",
+      "category": "Data Science",
+      "aliases": ["data analysis", "pandas", "numpy", "eda", "exploratory data analysis", "data science", "matplotlib", "seaborn", "excel"],
+      "type": "technical",
+      "resources": [
+        {"title": "Pandas User Guide", "url": "https://pandas.pydata.org/docs/user_guide/index.html"},
+        {"title": "Kaggle Learn", "url": "https://www.kaggle.com/learn"}
+      ]
+    },
+    {
+      "name": "Statistics",
+      "category": "Data Science",
+      "aliases": ["statistics", "probability", "hypothesis testing", "statistical analysis", "a/b testing"],
+      "type": "technical",
+      "resources": [
+        {"title": "Seeing Theory", "url": "https://seeing-theory.brown.edu/"}
+      ]
+    },
+    {
+      "name": "Data Visualization",
+      "category": "Data Science",
+      "aliases": ["data visualization", "power bi", "powerbi", "tableau", "plotly", "recharts"],
+      "type": "technical",
+      "resources": [
+        {"title": "Microsoft Power BI Learning", "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi"}
+      ]
+    },
+    {
+      "name": "Cloud & DevOps",
+      "category": "Cloud Computing",
+      "aliases": ["aws", "azure", "gcp", "google cloud", "docker", "kubernetes", "ci/cd", "cloud computing", "linux"],
+      "type": "technical",
+      "resources": [
+        {"title": "Docker Get Started", "url": "https://docs.docker.com/get-started/"},
+        {"title": "AWS Skill Builder", "url": "https://skillbuilder.aws/"}
+      ]
+    },
+    {
+      "name": "Git",
+      "category": "Software Development",
+      "aliases": ["git", "github", "gitlab", "version control"],
+      "type": "technical",
+      "resources": [
+        {"title": "Pro Git Book", "url": "https://git-scm.com/book/en/v2"}
+      ]
+    },
+    {
+      "name": "Data Structures & Algorithms",
+      "category": "Software Development",
+      "aliases": ["dsa", "data structures", "algorithms", "data structures and algorithms", "oop", "object oriented programming"],
+      "type": "technical",
+      "resources": [
+        {"title": "NeetCode Roadmap", "url": "https://neetcode.io/roadmap"}
+      ]
+    },
+    {
+      "name": "Communication",
+      "category": "Communication Skills",
+      "aliases": ["communication", "presentation", "technical writing", "teamwork", "leadership", "problem solving", "collaboration"],
+      "type": "soft",
+      "resources": [
+        {"title": "Google Technical Writing", "url": "https://developers.google.com/tech-writing"}
+      ]
+    }
+  ]
+}

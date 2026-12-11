@@ -1,0 +1,252 @@
+[
+  {
+    "id": "ml-engineer",
+    "title": "Machine Learning Engineer",
+    "category": "AI & Machine Learning",
+    "description": "Designs, builds, evaluates, and deploys production machine learning models and data pipelines.",
+    "required_skills": [
+      {"name": "Python", "expected_proficiency": "Advanced", "weight": 1.0},
+      {"name": "Machine Learning", "expected_proficiency": "Advanced", "weight": 1.0},
+      {"name": "Data Analysis", "expected_proficiency": "Intermediate", "weight": 0.9},
+      {"name": "SQL", "expected_proficiency": "Intermediate", "weight": 0.8},
+      {"name": "Data Structures & Algorithms", "expected_proficiency": "Intermediate", "weight": 0.8}
+    ],
+    "preferred_skills": [
+      {"name": "Deep Learning", "expected_proficiency": "Intermediate", "weight": 0.6},
+      {"name": "Cloud & DevOps", "expected_proficiency": "Beginner", "weight": 0.5},
+      {"name": "FastAPI", "expected_proficiency": "Intermediate", "weight": 0.5},
+      {"name": "Git", "expected_proficiency": "Intermediate", "weight": 0.5}
+    ],
+    "responsibilities": [
+      "Preprocess and engineer features from structured and unstructured datasets",
+      "Train, tune, and validate supervised and unsupervised ML models",
+      "Package models into REST APIs and monitor model drift in production",
+      "Collaborate with data engineers and product teams on ML integration"
+    ],
+    "relevant_tools": ["Scikit-learn", "PyTorch", "Pandas", "NumPy", "FastAPI", "Docker", "Git"],
+    "educational_background": "B.Tech/B.E. in CS, AI/ML, Data Science, or equivalent quantitative discipline."
+  },
+  {
+    "id": "ai-engineer",
+    "title": "AI Engineer",
+    "category": "AI & Machine Learning",
+    "description": "Builds intelligent applications combining NLP, deep learning, foundation models, and scalable backend services.",
+    "required_skills": [
+      {"name": "Python", "expected_proficiency": "Advanced", "weight": 1.0},
+      {"name": "NLP", "expected_proficiency": "Intermediate", "weight": 1.0},
+      {"name": "Deep Learning", "expected_proficiency": "Intermediate", "weight": 0.9},
+      {"name": "Machine Learning", "expected_proficiency": "Intermediate", "weight": 0.9},
+      {"name": "FastAPI", "expected_proficiency": "Intermediate", "weight": 0.8}
+    ],
+    "preferred_skills": [
+      {"name": "Cloud & DevOps", "expected_proficiency": "Intermediate", "weight": 0.6},
+      {"name": "SQL", "expected_proficiency": "Beginner", "weight": 0.5},
+      {"name": "Git", "expected_proficiency": "Intermediate", "weight": 0.5},
+      {"name": "Communication", "expected_proficiency": "Intermediate", "weight": 0.4}
+    ],
+    "responsibilities": [
+      "Architect retrieval-augmented and NLP-driven intelligent workflows",
+      "Fine-tune and evaluate neural and transformer-based models",
+      "Integrate AI services with production web backends and vector stores",
+      "Ensure explainability, latency optimization, and safety guardrails"
+    ],
+    "relevant_tools": ["PyTorch", "Hugging Face", "Scikit-learn", "FastAPI", "Docker", "PostgreSQL"],
+    "educational_background": "B.Tech/M.Tech in AI/ML, Computer Science, or related engineering field."
+  },
+  {
+    "id": "nlp-engineer",
+    "title": "NLP Engineer",
+    "category": "AI & Machine Learning",
+    "description": "Specializes in text processing, information extraction, semantic similarity, and language understanding systems.",
+    "required_skills": [
+      {"name": "Python", "expected_proficiency": "Advanced", "weight": 1.0},
+      {"name": "NLP", "expected_proficiency": "Advanced", "weight": 1.0},
+      {"name": "Machine Learning", "expected_proficiency": "Intermediate", "weight": 0.9},
+      {"name": "Deep Learning", "expected_proficiency": "Intermediate", "weight": 0.8}
+    ],
+    "preferred_skills": [
+      {"name": "Data Analysis", "expected_proficiency": "Intermediate", "weight": 0.6},
+      {"name": "FastAPI", "expected_proficiency": "Beginner", "weight": 0.5},
+      {"name": "Git", "expected_proficiency": "Intermediate", "weight": 0.5}
+    ],
+    "responsibilities": [
+      "Build text normalization, named entity recognition, and classification pipelines",
+      "Design TF-IDF, embedding, and transformer-based semantic search systems",
+      "Evaluate NLP models using precision, recall, F1, and human-in-the-loop metrics"
+    ],
+    "relevant_tools": ["spaCy", "NLTK", "Scikit-learn", "PyTorch", "Hugging Face", "PyMuPDF"],
+    "educational_background": "B.Tech in AI/ML, Computer Science, or Computational Linguistics."
+  },
+  {
+    "id": "data-scientist",
+    "title": "Data Scientist",
+    "category": "Data & Analytics",
+    "description": "Applies statistics, machine learning, and data storytelling to solve complex business and product problems.",
+    "required_skills": [
+      {"name": "Python", "expected_proficiency": "Intermediate", "weight": 1.0},
+      {"name": "Data Analysis", "expected_proficiency": "Advanced", "weight": 1.0},
+      {"name": "Statistics", "expected_proficiency": "Advanced", "weight": 1.0},
+      {"name": "Machine Learning", "expected_proficiency": "Intermediate", "weight": 0.9},
+      {"name": "SQL", "expected_proficiency": "Intermediate", "weight": 0.9}
+    ],
+    "preferred_skills": [
+      {"name": "Data Visualization", "expected_proficiency": "Intermediate", "weight": 0.6},
+      {"name": "NLP", "expected_proficiency": "Beginner", "weight": 0.5},
+      {"name": "Communication", "expected_proficiency": "Intermediate", "weight": 0.6}
+    ],
+    "responsibilities": [
+      "Formulate hypotheses and design A/B experiments",
+      "Build predictive models and quantify business impact",
+      "Communicate statistical findings to technical and non-technical stakeholders"
+    ],
+    "relevant_tools": ["Pandas", "NumPy", "Scikit-learn", "Jupyter", "SQL", "Matplotlib", "Seaborn"],
+    "educational_background": "B.Tech/B.Sc/M.Sc in Data Science, Statistics, CS, or Mathematics."
+  },
+  {
+    "id": "data-analyst",
+    "title": "Data Analyst",
+    "category": "Data & Analytics",
+    "description": "Transforms raw datasets into actionable insights through SQL querying, exploratory analysis, and dashboards.",
+    "required_skills": [
+      {"name": "SQL", "expected_proficiency": "Advanced", "weight": 1.0},
+      {"name": "Data Analysis", "expected_proficiency": "Intermediate", "weight": 1.0},
+      {"name": "Data Visualization", "expected_proficiency": "Intermediate", "weight": 0.9},
+      {"name": "Statistics", "expected_proficiency": "Intermediate", "weight": 0.8}
+    ],
+    "preferred_skills": [
+      {"name": "Python", "expected_proficiency": "Beginner", "weight": 0.6},
+      {"name": "Communication", "expected_proficiency": "Intermediate", "weight": 0.6}
+    ],
+    "responsibilities": [
+      "Write complex SQL queries to extract and aggregate operational metrics",
+      "Clean, validate, and analyze datasets using Python or Excel",
+      "Build executive dashboards and recurring KPI reports"
+    ],
+    "relevant_tools": ["SQL", "Excel", "Power BI", "Tableau", "Pandas", "Matplotlib"],
+    "educational_background": "Bachelor's degree in CS, IT, Statistics, Economics, or Business Analytics."
+  },
+  {
+    "id": "bi-analyst",
+    "title": "Business Intelligence Analyst",
+    "category": "Data & Analytics",
+    "description": "Designs semantic data models, KPI frameworks, and interactive BI dashboards for strategic decision-making.",
+    "required_skills": [
+      {"name": "SQL", "expected_proficiency": "Advanced", "weight": 1.0},
+      {"name": "Data Visualization", "expected_proficiency": "Advanced", "weight": 1.0},
+      {"name": "Data Analysis", "expected_proficiency": "Intermediate", "weight": 0.8},
+      {"name": "Communication", "expected_proficiency": "Intermediate", "weight": 0.8}
+    ],
+    "preferred_skills": [
+      {"name": "Statistics", "expected_proficiency": "Beginner", "weight": 0.5},
+      {"name": "PostgreSQL", "expected_proficiency": "Intermediate", "weight": 0.5},
+      {"name": "Python", "expected_proficiency": "Beginner", "weight": 0.4}
+    ],
+    "responsibilities": [
+      "Develop Power BI / Tableau dashboards with drill-down capabilities",
+      "Define star-schema data marts and standardized business metrics",
+      "Partner with leadership to translate questions into data views"
+    ],
+    "relevant_tools": ["Power BI", "Tableau", "SQL", "PostgreSQL", "Excel"],
+    "educational_background": "Bachelor's degree in Analytics, CS, Information Systems, or Finance."
+  },
+  {
+    "id": "junior-data-engineer",
+    "title": "Junior Data Engineer",
+    "category": "Data & Analytics",
+    "description": "Builds reliable ETL/ELT pipelines, data warehouses, and automated ingestion workflows.",
+    "required_skills": [
+      {"name": "Python", "expected_proficiency": "Intermediate", "weight": 1.0},
+      {"name": "SQL", "expected_proficiency": "Advanced", "weight": 1.0},
+      {"name": "PostgreSQL", "expected_proficiency": "Intermediate", "weight": 0.8},
+      {"name": "Data Analysis", "expected_proficiency": "Intermediate", "weight": 0.7}
+    ],
+    "preferred_skills": [
+      {"name": "Cloud & DevOps", "expected_proficiency": "Beginner", "weight": 0.6},
+      {"name": "Git", "expected_proficiency": "Intermediate", "weight": 0.5},
+      {"name": "MongoDB", "expected_proficiency": "Beginner", "weight": 0.4}
+    ],
+    "responsibilities": [
+      "Build and schedule batch and streaming data ingestion pipelines",
+      "Optimize relational schemas, indexes, and analytical SQL queries",
+      "Ensure data quality, lineage, and automated validation checks"
+    ],
+    "relevant_tools": ["Python", "SQL", "PostgreSQL", "Docker", "Git", "AWS/GCP"],
+    "educational_background": "B.Tech/B.E. in Computer Science, Data Engineering, or IT."
+  },
+  {
+    "id": "python-developer",
+    "title": "Python Developer",
+    "category": "Software Engineering",
+    "description": "Develops scalable backend services, APIs, automation tools, and data-driven applications in Python.",
+    "required_skills": [
+      {"name": "Python", "expected_proficiency": "Advanced", "weight": 1.0},
+      {"name": "FastAPI", "expected_proficiency": "Intermediate", "weight": 0.9},
+      {"name": "SQL", "expected_proficiency": "Intermediate", "weight": 0.8},
+      {"name": "Git", "expected_proficiency": "Intermediate", "weight": 0.8},
+      {"name": "Data Structures & Algorithms", "expected_proficiency": "Intermediate", "weight": 0.8}
+    ],
+    "preferred_skills": [
+      {"name": "PostgreSQL", "expected_proficiency": "Intermediate", "weight": 0.6},
+      {"name": "Cloud & DevOps", "expected_proficiency": "Beginner", "weight": 0.5},
+      {"name": "Communication", "expected_proficiency": "Intermediate", "weight": 0.4}
+    ],
+    "responsibilities": [
+      "Design and implement clean RESTful APIs with FastAPI or Django",
+      "Write unit and integration tests using Pytest",
+      "Optimize database queries and maintain modular backend architecture"
+    ],
+    "relevant_tools": ["Python", "FastAPI", "SQLAlchemy", "Pytest", "PostgreSQL", "Docker", "Git"],
+    "educational_background": "B.Tech/B.E./BCA/MCA in Computer Science or Software Engineering."
+  },
+  {
+    "id": "full-stack-developer",
+    "title": "Full Stack Developer",
+    "category": "Software Engineering",
+    "description": "Builds end-to-end web applications spanning responsive React frontends, REST APIs, and relational/NoSQL databases.",
+    "required_skills": [
+      {"name": "JavaScript", "expected_proficiency": "Intermediate", "weight": 1.0},
+      {"name": "React", "expected_proficiency": "Intermediate", "weight": 1.0},
+      {"name": "HTML/CSS", "expected_proficiency": "Intermediate", "weight": 0.9},
+      {"name": "SQL", "expected_proficiency": "Intermediate", "weight": 0.8},
+      {"name": "Git", "expected_proficiency": "Intermediate", "weight": 0.8}
+    ],
+    "preferred_skills": [
+      {"name": "TypeScript", "expected_proficiency": "Intermediate", "weight": 0.7},
+      {"name": "Node.js", "expected_proficiency": "Intermediate", "weight": 0.7},
+      {"name": "FastAPI", "expected_proficiency": "Intermediate", "weight": 0.6},
+      {"name": "Cloud & DevOps", "expected_proficiency": "Beginner", "weight": 0.5}
+    ],
+    "responsibilities": [
+      "Build accessible, responsive UI components in React and TypeScript",
+      "Develop secure authentication and RESTful backend APIs",
+      "Design database schemas and deploy full-stack applications"
+    ],
+    "relevant_tools": ["React", "TypeScript", "Tailwind CSS", "Node.js", "FastAPI", "PostgreSQL", "Git"],
+    "educational_background": "B.Tech/B.E. in CS/IT or equivalent full-stack portfolio."
+  },
+  {
+    "id": "software-developer",
+    "title": "Software Developer",
+    "category": "Software Engineering",
+    "description": "Designs, tests, and maintains reliable software systems using strong CS fundamentals and clean architecture.",
+    "required_skills": [
+      {"name": "Data Structures & Algorithms", "expected_proficiency": "Intermediate", "weight": 1.0},
+      {"name": "Python", "expected_proficiency": "Intermediate", "weight": 0.9},
+      {"name": "SQL", "expected_proficiency": "Intermediate", "weight": 0.8},
+      {"name": "Git", "expected_proficiency": "Intermediate", "weight": 0.8},
+      {"name": "Communication", "expected_proficiency": "Intermediate", "weight": 0.7}
+    ],
+    "preferred_skills": [
+      {"name": "Java", "expected_proficiency": "Intermediate", "weight": 0.6},
+      {"name": "JavaScript", "expected_proficiency": "Beginner", "weight": 0.5},
+      {"name": "Cloud & DevOps", "expected_proficiency": "Beginner", "weight": 0.5}
+    ],
+    "responsibilities": [
+      "Implement well-tested, maintainable application modules",
+      "Participate in code reviews, debugging, and system design",
+      "Collaborate in agile sprints to deliver production features"
+    ],
+    "relevant_tools": ["Python", "Java", "Git", "SQL", "Docker", "VS Code"],
+    "educational_background": "B.Tech/B.E. in Computer Science, IT, or related engineering branch."
+  }
+]

@@ -1,0 +1,2054 @@
+[
+  {
+    "id": "PY-BEG-01",
+    "skill": "Python",
+    "topic": "Fundamentals",
+    "difficulty": "Beginner",
+    "question_text": "What is the output of `print(type([1, 2, 3]))` in Python?",
+    "question_format": "mcq",
+    "options": [
+      "<class 'tuple'>",
+      "<class 'list'>",
+      "<class 'dict'>",
+      "<class 'set'>"
+    ],
+    "correct_answer": "<class 'list'>",
+    "explanation": "Square brackets `[]` define a mutable list in Python.",
+    "marks": 1,
+    "concept": "Built-in collection literals"
+  },
+  {
+    "id": "PY-BEG-02",
+    "skill": "Python",
+    "topic": "Data Types",
+    "difficulty": "Beginner",
+    "question_text": "Which Python data type is immutable?",
+    "question_format": "mcq",
+    "options": [
+      "list",
+      "dict",
+      "tuple",
+      "set"
+    ],
+    "correct_answer": "tuple",
+    "explanation": "Tuples cannot be modified after creation, unlike lists, dicts, and sets.",
+    "marks": 1,
+    "concept": "Mutability vs immutability"
+  },
+  {
+    "id": "PY-BEG-03",
+    "skill": "Python",
+    "topic": "Functions",
+    "difficulty": "Beginner",
+    "question_text": "What does a Python function return if it has no explicit `return` statement?",
+    "question_format": "mcq",
+    "options": [
+      "0",
+      "False",
+      "None",
+      "Raises ValueError"
+    ],
+    "correct_answer": "None",
+    "explanation": "Functions without a return value implicitly return `None`.",
+    "marks": 1,
+    "concept": "Function return semantics"
+  },
+  {
+    "id": "PY-INT-01",
+    "skill": "Python",
+    "topic": "Data Structures",
+    "difficulty": "Intermediate",
+    "question_text": "What is the average time complexity of checking `key in my_dict` for a Python dictionary?",
+    "question_format": "mcq",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "correct_answer": "O(1)",
+    "explanation": "Python dictionaries use hash tables, giving O(1) average-case lookup.",
+    "marks": 2,
+    "concept": "Hash table lookup complexity"
+  },
+  {
+    "id": "PY-INT-02",
+    "skill": "Python",
+    "topic": "Exception Handling",
+    "difficulty": "Intermediate",
+    "question_text": "In a `try / except / else / finally` block, when does the `else` block execute?",
+    "question_format": "mcq",
+    "options": [
+      "Only when an exception is raised",
+      "Only when no exception is raised in the try block",
+      "Always, regardless of exceptions",
+      "Only when finally fails"
+    ],
+    "correct_answer": "Only when no exception is raised in the try block",
+    "explanation": "The `else` clause runs strictly if the `try` suite completes without raising an exception.",
+    "marks": 2,
+    "concept": "Exception control flow"
+  },
+  {
+    "id": "PY-INT-03",
+    "skill": "Python",
+    "topic": "OOP",
+    "difficulty": "Intermediate",
+    "question_text": "What is the purpose of `__init__` in a Python class?",
+    "question_format": "mcq",
+    "options": [
+      "It allocates raw memory before object creation",
+      "It initializes a newly created instance's attributes",
+      "It destroys the object when out of scope",
+      "It makes a class static"
+    ],
+    "correct_answer": "It initializes a newly created instance's attributes",
+    "explanation": "`__new__` creates the instance, and `__init__` initializes its state.",
+    "marks": 2,
+    "concept": "Object initialization lifecycle"
+  },
+  {
+    "id": "PY-INT-04",
+    "skill": "Python",
+    "topic": "File Handling",
+    "difficulty": "Intermediate",
+    "question_text": "Why is `with open('data.txt', 'r') as f:` preferred over `f = open('data.txt', 'r')`?",
+    "question_format": "mcq",
+    "options": [
+      "It reads the file twice as fast",
+      "It automatically closes the file even if an exception occurs",
+      "It converts text to JSON automatically",
+      "It locks the file for all users"
+    ],
+    "correct_answer": "It automatically closes the file even if an exception occurs",
+    "explanation": "Context managers guarantee `__exit__` cleanup even when exceptions are raised.",
+    "marks": 2,
+    "concept": "Context managers and resource safety"
+  },
+  {
+    "id": "PY-ADV-01",
+    "skill": "Python",
+    "topic": "Practical Programming",
+    "difficulty": "Advanced",
+    "question_text": "What is the key advantage of a generator expression `(x*x for x in range(10**6))` over a list comprehension `[x*x for x in range(10**6)]`?",
+    "question_format": "mcq",
+    "options": [
+      "It sorts elements automatically",
+      "It evaluates lazily and uses O(1) memory",
+      "It runs across multiple CPU cores",
+      "It allows random indexing by position"
+    ],
+    "correct_answer": "It evaluates lazily and uses O(1) memory",
+    "explanation": "Generators yield items one at a time on demand without materializing the full sequence in memory.",
+    "marks": 3,
+    "concept": "Lazy evaluation and memory efficiency"
+  },
+  {
+    "id": "PY-ADV-02",
+    "skill": "Python",
+    "topic": "Functions",
+    "difficulty": "Advanced",
+    "question_text": "What happens when you use a mutable default argument like `def add_item(x, items=[]):`?",
+    "question_format": "mcq",
+    "options": [
+      "A new list is created on every call",
+      "Python raises a SyntaxError",
+      "The same list object is shared across all calls that omit `items`",
+      "The list is converted to a tuple"
+    ],
+    "correct_answer": "The same list object is shared across all calls that omit `items`",
+    "explanation": "Default arguments are evaluated once at function definition time, not on each invocation.",
+    "marks": 3,
+    "concept": "Default argument binding"
+  },
+  {
+    "id": "PY-ADV-03",
+    "skill": "Python",
+    "topic": "OOP",
+    "difficulty": "Advanced",
+    "question_text": "Which mechanism allows a Python decorator to preserve the wrapped function's `__name__` and `__doc__`?",
+    "question_format": "mcq",
+    "options": [
+      "@staticmethod",
+      "@functools.wraps(func)",
+      "@property",
+      "@classmethod"
+    ],
+    "correct_answer": "@functools.wraps(func)",
+    "explanation": "`functools.wraps` copies metadata from the original function onto the wrapper.",
+    "marks": 3,
+    "concept": "Decorators and introspection"
+  },
+  {
+    "id": "SQL-BEG-01",
+    "skill": "SQL",
+    "topic": "SQL Fundamentals",
+    "difficulty": "Beginner",
+    "question_text": "Which SQL clause is used to filter rows before grouping?",
+    "question_format": "mcq",
+    "options": [
+      "HAVING",
+      "WHERE",
+      "ORDER BY",
+      "GROUP BY"
+    ],
+    "correct_answer": "WHERE",
+    "explanation": "`WHERE` filters individual rows prior to `GROUP BY`, whereas `HAVING` filters grouped results.",
+    "marks": 1,
+    "concept": "Row filtering vs group filtering"
+  },
+  {
+    "id": "SQL-BEG-02",
+    "skill": "SQL",
+    "topic": "SELECT Queries",
+    "difficulty": "Beginner",
+    "question_text": "Which keyword removes duplicate rows from a `SELECT` query result?",
+    "question_format": "mcq",
+    "options": [
+      "UNIQUE",
+      "DISTINCT",
+      "SINGLE",
+      "FILTER"
+    ],
+    "correct_answer": "DISTINCT",
+    "explanation": "`SELECT DISTINCT column FROM table` returns only unique combinations.",
+    "marks": 1,
+    "concept": "Deduplication in SELECT"
+  },
+  {
+    "id": "SQL-BEG-03",
+    "skill": "SQL",
+    "topic": "Filtering",
+    "difficulty": "Beginner",
+    "question_text": "How do you check for missing values in a SQL `WHERE` clause?",
+    "question_format": "mcq",
+    "options": [
+      "col = NULL",
+      "col == NULL",
+      "col IS NULL",
+      "col EQUALS NULL"
+    ],
+    "correct_answer": "col IS NULL",
+    "explanation": "In SQL three-valued logic, `= NULL` evaluates to UNKNOWN; `IS NULL` must be used.",
+    "marks": 1,
+    "concept": "NULL semantics"
+  },
+  {
+    "id": "SQL-INT-01",
+    "skill": "SQL",
+    "topic": "Joins",
+    "difficulty": "Intermediate",
+    "question_text": "What does a `LEFT JOIN` between `users` and `orders` return?",
+    "question_format": "mcq",
+    "options": [
+      "Only users who have at least one order",
+      "All users, with NULLs for order columns when a user has no orders",
+      "Only orders without a matching user",
+      "The Cartesian product of both tables"
+    ],
+    "correct_answer": "All users, with NULLs for order columns when a user has no orders",
+    "explanation": "A LEFT JOIN preserves every row from the left table and matches rows from the right table where possible.",
+    "marks": 2,
+    "concept": "Outer join semantics"
+  },
+  {
+    "id": "SQL-INT-02",
+    "skill": "SQL",
+    "topic": "Aggregation",
+    "difficulty": "Intermediate",
+    "question_text": "Which query correctly finds departments with more than 5 employees?",
+    "question_format": "mcq",
+    "options": [
+      "SELECT dept, COUNT(*) FROM emp WHERE COUNT(*) > 5 GROUP BY dept;",
+      "SELECT dept, COUNT(*) FROM emp GROUP BY dept HAVING COUNT(*) > 5;",
+      "SELECT dept, COUNT(*) FROM emp GROUP BY dept ORDER BY COUNT(*) > 5;",
+      "SELECT dept FROM emp HAVING COUNT(*) > 5;"
+    ],
+    "correct_answer": "SELECT dept, COUNT(*) FROM emp GROUP BY dept HAVING COUNT(*) > 5;",
+    "explanation": "Aggregate conditions must be placed in `HAVING`, not `WHERE`.",
+    "marks": 2,
+    "concept": "GROUP BY and HAVING"
+  },
+  {
+    "id": "SQL-INT-03",
+    "skill": "SQL",
+    "topic": "Database Design",
+    "difficulty": "Intermediate",
+    "question_text": "What is the primary role of a Foreign Key constraint?",
+    "question_format": "mcq",
+    "options": [
+      "To encrypt column values",
+      "To enforce referential integrity between two tables",
+      "To automatically sort a table",
+      "To allow duplicate primary keys"
+    ],
+    "correct_answer": "To enforce referential integrity between two tables",
+    "explanation": "Foreign keys ensure child records reference valid existing parent records.",
+    "marks": 2,
+    "concept": "Referential integrity"
+  },
+  {
+    "id": "SQL-ADV-01",
+    "skill": "SQL",
+    "topic": "Subqueries",
+    "difficulty": "Advanced",
+    "question_text": "How does a correlated subquery differ from a standard subquery?",
+    "question_format": "mcq",
+    "options": [
+      "It runs only once before the outer query",
+      "It references columns from the outer query and is evaluated per outer row",
+      "It cannot be used inside a WHERE clause",
+      "It only works with DELETE statements"
+    ],
+    "correct_answer": "It references columns from the outer query and is evaluated per outer row",
+    "explanation": "A correlated subquery depends on values from the outer query's current row.",
+    "marks": 3,
+    "concept": "Correlated subqueries"
+  },
+  {
+    "id": "SQL-ADV-02",
+    "skill": "SQL",
+    "topic": "Aggregation",
+    "difficulty": "Advanced",
+    "question_text": "What is the key difference between `ROW_NUMBER()`, `RANK()`, and `DENSE_RANK()` on tied values?",
+    "question_format": "mcq",
+    "options": [
+      "ROW_NUMBER assigns unique sequential numbers; RANK leaves gaps after ties; DENSE_RANK does not leave gaps",
+      "All three produce identical outputs on ties",
+      "DENSE_RANK leaves gaps while RANK does not",
+      "ROW_NUMBER cannot be used with OVER (PARTITION BY ...)"
+    ],
+    "correct_answer": "ROW_NUMBER assigns unique sequential numbers; RANK leaves gaps after ties; DENSE_RANK does not leave gaps",
+    "explanation": "Window ranking functions differ specifically in how they handle ties and subsequent rank numbers.",
+    "marks": 3,
+    "concept": "Window functions"
+  },
+  {
+    "id": "ML-BEG-01",
+    "skill": "Machine Learning",
+    "topic": "Fundamentals",
+    "difficulty": "Beginner",
+    "question_text": "Which task is an example of supervised learning?",
+    "question_format": "mcq",
+    "options": [
+      "Grouping customers without labels using K-Means",
+      "Predicting house prices from labeled historical sales data",
+      "Reducing feature dimensions with PCA",
+      "Finding frequent itemsets"
+    ],
+    "correct_answer": "Predicting house prices from labeled historical sales data",
+    "explanation": "Supervised learning trains on input-output pairs where target labels are known.",
+    "marks": 1,
+    "concept": "Supervised vs unsupervised learning"
+  },
+  {
+    "id": "ML-BEG-02",
+    "skill": "Machine Learning",
+    "topic": "Preprocessing",
+    "difficulty": "Beginner",
+    "question_text": "Why do we split data into training and test sets before fitting a model?",
+    "question_format": "mcq",
+    "options": [
+      "To double the dataset size",
+      "To evaluate how well the model generalizes to unseen data",
+      "To make training slower",
+      "To remove all missing values automatically"
+    ],
+    "correct_answer": "To evaluate how well the model generalizes to unseen data",
+    "explanation": "Evaluating on held-out test data prevents overly optimistic performance estimates from memorization.",
+    "marks": 1,
+    "concept": "Generalization and train-test split"
+  },
+  {
+    "id": "ML-INT-01",
+    "skill": "Machine Learning",
+    "topic": "Model Evaluation",
+    "difficulty": "Intermediate",
+    "question_text": "Why is accuracy misleading on a dataset where 99% of transactions are legitimate and 1% are fraud?",
+    "question_format": "mcq",
+    "options": [
+      "Accuracy requires continuous targets",
+      "A trivial classifier predicting 'legitimate' always achieves 99% accuracy while missing all fraud",
+      "Fraud datasets cannot use confusion matrices",
+      "Accuracy is always lower than F1-score"
+    ],
+    "correct_answer": "A trivial classifier predicting 'legitimate' always achieves 99% accuracy while missing all fraud",
+    "explanation": "Class imbalance makes accuracy uninformative; precision, recall, F1, or PR-AUC are preferred.",
+    "marks": 2,
+    "concept": "Imbalanced classification metrics"
+  },
+  {
+    "id": "ML-INT-02",
+    "skill": "Machine Learning",
+    "topic": "Overfitting & Regularization",
+    "difficulty": "Intermediate",
+    "question_text": "A model has 99% training accuracy but 62% validation accuracy. What is happening?",
+    "question_format": "mcq",
+    "options": [
+      "Underfitting",
+      "Overfitting (high variance)",
+      "Data leakage in validation",
+      "Optimal generalization"
+    ],
+    "correct_answer": "Overfitting (high variance)",
+    "explanation": "A large gap between high training performance and low validation performance indicates overfitting.",
+    "marks": 2,
+    "concept": "Bias-variance tradeoff"
+  },
+  {
+    "id": "ML-INT-03",
+    "skill": "Machine Learning",
+    "topic": "Feature Engineering",
+    "difficulty": "Intermediate",
+    "question_text": "Why should `StandardScaler.fit()` be called only on the training set and not the combined train+test set?",
+    "question_format": "mcq",
+    "options": [
+      "Calling fit on test data causes a syntax error",
+      "Fitting on test data leaks test distribution statistics into training",
+      "StandardScaler only works on small arrays",
+      "Test data does not need scaling"
+    ],
+    "correct_answer": "Fitting on test data leaks test distribution statistics into training",
+    "explanation": "Using test mean/variance during preprocessing introduces data leakage.",
+    "marks": 2,
+    "concept": "Preventing data leakage"
+  },
+  {
+    "id": "ML-ADV-01",
+    "skill": "Machine Learning",
+    "topic": "Overfitting & Regularization",
+    "difficulty": "Advanced",
+    "question_text": "How does L1 (Lasso) regularization differ from L2 (Ridge) regularization?",
+    "question_format": "mcq",
+    "options": [
+      "L1 tends to produce sparse weights (exact zeros), performing feature selection",
+      "L2 sets all weights to zero",
+      "L1 only works for tree-based models",
+      "L2 cannot be used with gradient descent"
+    ],
+    "correct_answer": "L1 tends to produce sparse weights (exact zeros), performing feature selection",
+    "explanation": "The L1 penalty's diamond constraint geometry drives less important coefficients to exactly zero.",
+    "marks": 3,
+    "concept": "L1 vs L2 regularization"
+  },
+  {
+    "id": "ML-ADV-02",
+    "skill": "Machine Learning",
+    "topic": "Supervised Learning",
+    "difficulty": "Advanced",
+    "question_text": "In Random Forest vs Gradient Boosting, how do the trees differ in training?",
+    "question_format": "mcq",
+    "options": [
+      "Random Forest trains independent trees in parallel (bagging); Gradient Boosting trains trees sequentially to correct residual errors",
+      "Random Forest trains sequentially; Gradient Boosting trains in parallel",
+      "Both use identical bagging strategies",
+      "Gradient Boosting cannot be used for regression"
+    ],
+    "correct_answer": "Random Forest trains independent trees in parallel (bagging); Gradient Boosting trains trees sequentially to correct residual errors",
+    "explanation": "Bagging reduces variance via parallel bootstrapped trees; boosting reduces bias sequentially.",
+    "marks": 3,
+    "concept": "Bagging vs Boosting"
+  },
+  {
+    "id": "DA-BEG-01",
+    "skill": "Data Analysis",
+    "topic": "Pandas",
+    "difficulty": "Beginner",
+    "question_text": "Which Pandas method returns summary statistics (count, mean, std, min, quartiles, max) for numeric columns?",
+    "question_format": "mcq",
+    "options": [
+      "df.info()",
+      "df.describe()",
+      "df.head()",
+      "df.columns()"
+    ],
+    "correct_answer": "df.describe()",
+    "explanation": "`df.describe()` computes descriptive statistics across numeric columns.",
+    "marks": 1,
+    "concept": "Exploratory data summary"
+  },
+  {
+    "id": "DA-BEG-02",
+    "skill": "Data Analysis",
+    "topic": "Data Cleaning",
+    "difficulty": "Beginner",
+    "question_text": "Which Pandas expression counts missing values per column in `df`?",
+    "question_format": "mcq",
+    "options": [
+      "df.isna().sum()",
+      "df.dropna().count()",
+      "df.isnull().mean()",
+      "df.empty()"
+    ],
+    "correct_answer": "df.isna().sum()",
+    "explanation": "`df.isna()` returns a boolean DataFrame and `.sum()` counts True values per column.",
+    "marks": 1,
+    "concept": "Missing value inspection"
+  },
+  {
+    "id": "DA-INT-01",
+    "skill": "Data Analysis",
+    "topic": "Pandas",
+    "difficulty": "Intermediate",
+    "question_text": "What is the difference between `df.loc[]` and `df.iloc[]` in Pandas?",
+    "question_format": "mcq",
+    "options": [
+      "`loc` is label-based indexing; `iloc` is integer position-based indexing",
+      "`iloc` is label-based; `loc` is integer position-based",
+      "They are identical aliases",
+      "`loc` only selects columns"
+    ],
+    "correct_answer": "`loc` is label-based indexing; `iloc` is integer position-based indexing",
+    "explanation": "`loc` uses index/column labels, whereas `iloc` uses 0-based integer positions.",
+    "marks": 2,
+    "concept": "DataFrame indexing"
+  },
+  {
+    "id": "DA-INT-02",
+    "skill": "Data Analysis",
+    "topic": "Grouping & Merging",
+    "difficulty": "Intermediate",
+    "question_text": "Which Pandas operation computes total sales per region?",
+    "question_format": "mcq",
+    "options": [
+      "df.groupby('region')['sales'].sum()",
+      "df.sort_values('region')['sales']",
+      "df.merge('region', 'sales')",
+      "df.pivot('sales')"
+    ],
+    "correct_answer": "df.groupby('region')['sales'].sum()",
+    "explanation": "`groupby` splits by key, selects the target column, and applies aggregation.",
+    "marks": 2,
+    "concept": "Split-apply-combine"
+  },
+  {
+    "id": "DA-ADV-01",
+    "skill": "Data Analysis",
+    "topic": "NumPy",
+    "difficulty": "Advanced",
+    "question_text": "Why are vectorized NumPy operations much faster than Python `for` loops over lists?",
+    "question_format": "mcq",
+    "options": [
+      "NumPy runs in a browser",
+      "NumPy executes contiguous C-level loops on homogeneous typed memory without per-element Python type checking",
+      "NumPy skips floating-point precision",
+      "Python loops cannot iterate over numbers"
+    ],
+    "correct_answer": "NumPy executes contiguous C-level loops on homogeneous typed memory without per-element Python type checking",
+    "explanation": "Vectorization avoids Python bytecode dispatch and boxing overhead.",
+    "marks": 3,
+    "concept": "Vectorized computation"
+  },
+  {
+    "id": "NLP-BEG-01",
+    "skill": "NLP",
+    "topic": "Text Preprocessing",
+    "difficulty": "Beginner",
+    "question_text": "What is tokenization in Natural Language Processing?",
+    "question_format": "mcq",
+    "options": [
+      "Encrypting text with JWT",
+      "Splitting raw text into smaller units such as words or subwords",
+      "Translating text into SQL",
+      "Removing all vowels from text"
+    ],
+    "correct_answer": "Splitting raw text into smaller units such as words or subwords",
+    "explanation": "Tokenization segments text into tokens for downstream representation.",
+    "marks": 1,
+    "concept": "Tokenization"
+  },
+  {
+    "id": "NLP-INT-01",
+    "skill": "NLP",
+    "topic": "TF-IDF",
+    "difficulty": "Intermediate",
+    "question_text": "In TF-IDF, why does a word appearing in almost every document receive a low weight?",
+    "question_format": "mcq",
+    "options": [
+      "Its Term Frequency is zero",
+      "Its Inverse Document Frequency (IDF) is low because it lacks discriminative power",
+      "TF-IDF removes all nouns",
+      "IDF increases for common words"
+    ],
+    "correct_answer": "Its Inverse Document Frequency (IDF) is low because it lacks discriminative power",
+    "explanation": "IDF downweights ubiquitous terms so rare, informative terms stand out.",
+    "marks": 2,
+    "concept": "TF-IDF weighting"
+  },
+  {
+    "id": "NLP-INT-02",
+    "skill": "NLP",
+    "topic": "Text Preprocessing",
+    "difficulty": "Intermediate",
+    "question_text": "How does lemmatization differ from stemming?",
+    "question_format": "mcq",
+    "options": [
+      "Lemmatization uses vocabulary/morphology to return a valid dictionary base word; stemming heuristically chops suffixes",
+      "Stemming always returns valid dictionary words; lemmatization does not",
+      "They are identical",
+      "Lemmatization only works on numbers"
+    ],
+    "correct_answer": "Lemmatization uses vocabulary/morphology to return a valid dictionary base word; stemming heuristically chops suffixes",
+    "explanation": "For example, 'better' -> 'good' with lemmatization, whereas stemming only strips endings.",
+    "marks": 2,
+    "concept": "Morphological normalization"
+  },
+  {
+    "id": "NLP-ADV-01",
+    "skill": "NLP",
+    "topic": "Embeddings & Similarity",
+    "difficulty": "Advanced",
+    "question_text": "Why is cosine similarity commonly used to compare TF-IDF or embedding vectors of documents of different lengths?",
+    "question_format": "mcq",
+    "options": [
+      "It measures the angle between vectors, making it invariant to document length (magnitude)",
+      "It requires identical word counts",
+      "It always returns negative numbers",
+      "It only compares the first 10 words"
+    ],
+    "correct_answer": "It measures the angle between vectors, making it invariant to document length (magnitude)",
+    "explanation": "Cosine similarity normalizes by vector norms, focusing on directional/topic alignment.",
+    "marks": 3,
+    "concept": "Vector space similarity"
+  },
+  {
+    "id": "DL-BEG-01",
+    "skill": "Deep Learning",
+    "topic": "Neural Networks",
+    "difficulty": "Beginner",
+    "question_text": "Why are non-linear activation functions (like ReLU) needed in hidden layers of a neural network?",
+    "question_format": "mcq",
+    "options": [
+      "Without non-linearity, stacked linear layers collapse into a single linear transformation",
+      "They convert images into text",
+      "They eliminate the need for weights",
+      "They reduce the dataset size"
+    ],
+    "correct_answer": "Without non-linearity, stacked linear layers collapse into a single linear transformation",
+    "explanation": "Non-linearities enable neural networks to approximate complex non-linear decision boundaries.",
+    "marks": 1,
+    "concept": "Activation functions"
+  },
+  {
+    "id": "DL-INT-01",
+    "skill": "Deep Learning",
+    "topic": "Regularization",
+    "difficulty": "Intermediate",
+    "question_text": "What does Dropout do during neural network training?",
+    "question_format": "mcq",
+    "options": [
+      "Permanently deletes layers",
+      "Randomly zeroes a fraction of activations during training to prevent co-adaptation",
+      "Increases learning rate exponentially",
+      "Skips backpropagation"
+    ],
+    "correct_answer": "Randomly zeroes a fraction of activations during training to prevent co-adaptation",
+    "explanation": "Dropout acts as an implicit ensemble regularizer during training (disabled at inference).",
+    "marks": 2,
+    "concept": "Dropout regularization"
+  },
+  {
+    "id": "DL-INT-02",
+    "skill": "Deep Learning",
+    "topic": "CNNs",
+    "difficulty": "Intermediate",
+    "question_text": "Why are Convolutional Neural Networks (CNNs) well-suited for image tasks compared to dense MLPs?",
+    "question_format": "mcq",
+    "options": [
+      "Weight sharing and local receptive fields capture spatial hierarchies with far fewer parameters",
+      "CNNs do not use gradients",
+      "CNNs only work on 1D text",
+      "MLPs cannot output probabilities"
+    ],
+    "correct_answer": "Weight sharing and local receptive fields capture spatial hierarchies with far fewer parameters",
+    "explanation": "Convolutional filters exploit translation equivariance and spatial locality.",
+    "marks": 2,
+    "concept": "Convolutional inductive bias"
+  },
+  {
+    "id": "DL-ADV-01",
+    "skill": "Deep Learning",
+    "topic": "Transformers",
+    "difficulty": "Advanced",
+    "question_text": "What problem does Self-Attention solve compared to vanilla RNNs?",
+    "question_format": "mcq",
+    "options": [
+      "It captures long-range dependencies in O(1) sequential path length and enables parallel token processing",
+      "It removes all matrix multiplications",
+      "It requires no positional information",
+      "It only processes one token per second"
+    ],
+    "correct_answer": "It captures long-range dependencies in O(1) sequential path length and enables parallel token processing",
+    "explanation": "Self-attention directly relates any two positions in a sequence without recurrent bottlenecks.",
+    "marks": 3,
+    "concept": "Self-attention architecture"
+  },
+  {
+    "id": "JS-BEG-01",
+    "skill": "JavaScript",
+    "topic": "Fundamentals",
+    "difficulty": "Beginner",
+    "question_text": "What is the difference between `===` and `==` in JavaScript?",
+    "question_format": "mcq",
+    "options": [
+      "`===` checks both value and type without coercion; `==` performs type coercion",
+      "`==` is stricter than `===`",
+      "They behave identically",
+      "`===` only compares strings"
+    ],
+    "correct_answer": "`===` checks both value and type without coercion; `==` performs type coercion",
+    "explanation": "Strict equality (`===`) avoids unexpected type coercion bugs.",
+    "marks": 1,
+    "concept": "Strict vs loose equality"
+  },
+  {
+    "id": "JS-INT-01",
+    "skill": "JavaScript",
+    "topic": "Async Programming",
+    "difficulty": "Intermediate",
+    "question_text": "What does an `async` function always return in JavaScript?",
+    "question_format": "mcq",
+    "options": [
+      "A raw value",
+      "A Promise",
+      "An Array",
+      "undefined"
+    ],
+    "correct_answer": "A Promise",
+    "explanation": "Values returned from an `async` function are automatically wrapped in a resolved Promise.",
+    "marks": 2,
+    "concept": "Async/await & Promises"
+  },
+  {
+    "id": "JS-ADV-01",
+    "skill": "JavaScript",
+    "topic": "Scope & Closures",
+    "difficulty": "Advanced",
+    "question_text": "What is a closure in JavaScript?",
+    "question_format": "mcq",
+    "options": [
+      "A syntax error when braces are missing",
+      "A function bundled with references to its lexical environment, retaining access to outer variables after the outer function returns",
+      "A way to close browser tabs",
+      "A global variable declaration"
+    ],
+    "correct_answer": "A function bundled with references to its lexical environment, retaining access to outer variables after the outer function returns",
+    "explanation": "Closures enable data privacy, factory functions, and stateful callbacks.",
+    "marks": 3,
+    "concept": "Lexical scoping and closures"
+  },
+  {
+    "id": "REACT-BEG-01",
+    "skill": "React",
+    "topic": "Components & State",
+    "difficulty": "Beginner",
+    "question_text": "Why should you pass a unique `key` prop when rendering lists in React?",
+    "question_format": "mcq",
+    "options": [
+      "To style list items with CSS",
+      "To help React identify which items changed, were added, or removed during reconciliation",
+      "To encrypt props",
+      "To sort the array automatically"
+    ],
+    "correct_answer": "To help React identify which items changed, were added, or removed during reconciliation",
+    "explanation": "Stable keys preserve component state and optimize DOM updates.",
+    "marks": 1,
+    "concept": "Reconciliation keys"
+  },
+  {
+    "id": "REACT-INT-01",
+    "skill": "React",
+    "topic": "Hooks",
+    "difficulty": "Intermediate",
+    "question_text": "What happens if you pass an empty dependency array `[]` to `useEffect`?",
+    "question_format": "mcq",
+    "options": [
+      "The effect runs on every render",
+      "The effect runs once after the initial mount (and its cleanup runs on unmount)",
+      "The effect never runs",
+      "React throws an error"
+    ],
+    "correct_answer": "The effect runs once after the initial mount (and its cleanup runs on unmount)",
+    "explanation": "An empty dependency array tells React the effect has no reactive dependencies.",
+    "marks": 2,
+    "concept": "useEffect dependency array"
+  },
+  {
+    "id": "REACT-ADV-01",
+    "skill": "React",
+    "topic": "Performance",
+    "difficulty": "Advanced",
+    "question_text": "Why should you avoid mutating React state directly (e.g., `items.push(x); setItems(items)`)?",
+    "question_format": "mcq",
+    "options": [
+      "React uses Object.is reference comparison, so mutating in place may skip re-rendering",
+      "Array.push is deprecated in JavaScript",
+      "It deletes the component",
+      "It always causes an infinite loop"
+    ],
+    "correct_answer": "React uses Object.is reference comparison, so mutating in place may skip re-rendering",
+    "explanation": "Creating a new reference (`[...items, x]`) ensures React detects the state update reliably.",
+    "marks": 3,
+    "concept": "Immutable state updates"
+  },
+  {
+    "id": "DSA-BEG-01",
+    "skill": "Data Structures & Algorithms",
+    "topic": "Complexity",
+    "difficulty": "Beginner",
+    "question_text": "What is the time complexity of Binary Search on a sorted array of `n` elements?",
+    "question_format": "mcq",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n^2)"
+    ],
+    "correct_answer": "O(log n)",
+    "explanation": "Each comparison halves the remaining search space.",
+    "marks": 1,
+    "concept": "Logarithmic search"
+  },
+  {
+    "id": "DSA-INT-01",
+    "skill": "Data Structures & Algorithms",
+    "topic": "Data Structures",
+    "difficulty": "Intermediate",
+    "question_text": "Which data structure is used for Breadth-First Search (BFS) traversal of a graph?",
+    "question_format": "mcq",
+    "options": [
+      "Stack",
+      "Queue",
+      "Priority Heap",
+      "Binary Search Tree"
+    ],
+    "correct_answer": "Queue",
+    "explanation": "BFS explores vertices level by level using FIFO order via a Queue.",
+    "marks": 2,
+    "concept": "Graph traversal"
+  },
+  {
+    "id": "DSA-ADV-01",
+    "skill": "Data Structures & Algorithms",
+    "topic": "Dynamic Programming",
+    "difficulty": "Advanced",
+    "question_text": "Which two properties must a problem satisfy to be solved effectively with Dynamic Programming?",
+    "question_format": "mcq",
+    "options": [
+      "Greedy choice and sorting",
+      "Optimal substructure and overlapping subproblems",
+      "Constant space and recursion",
+      "Directed acyclic edges only"
+    ],
+    "correct_answer": "Optimal substructure and overlapping subproblems",
+    "explanation": "DP caches solutions to recurring subproblems to build optimal solutions.",
+    "marks": 3,
+    "concept": "Dynamic programming foundations"
+  },
+  {
+    "id": "FASTAPI-BEG-01",
+    "skill": "FastAPI",
+    "topic": "Routing",
+    "difficulty": "Beginner",
+    "question_text": "What library does FastAPI use for automatic request/response data validation and serialization?",
+    "question_format": "mcq",
+    "options": [
+      "SQLAlchemy",
+      "Pydantic",
+      "Matplotlib",
+      "Jinja2"
+    ],
+    "correct_answer": "Pydantic",
+    "explanation": "FastAPI relies on Pydantic models and Python type hints for validation and OpenAPI generation.",
+    "marks": 1,
+    "concept": "Pydantic integration"
+  },
+  {
+    "id": "FASTAPI-INT-01",
+    "skill": "FastAPI",
+    "topic": "Dependency Injection",
+    "difficulty": "Intermediate",
+    "question_text": "How is `Depends(...)` commonly used in FastAPI endpoints?",
+    "question_format": "mcq",
+    "options": [
+      "To compile frontend TypeScript",
+      "To inject reusable dependencies like DB sessions or authenticated current_user",
+      "To replace HTTP status codes",
+      "To schedule cron jobs"
+    ],
+    "correct_answer": "To inject reusable dependencies like DB sessions or authenticated current_user",
+    "explanation": "FastAPI's DI system cleanly manages DB lifecycles, auth guards, and shared logic.",
+    "marks": 2,
+    "concept": "Dependency injection"
+  },
+  {
+    "id": "FASTAPI-ADV-01",
+    "skill": "FastAPI",
+    "topic": "Concurrency",
+    "difficulty": "Advanced",
+    "question_text": "What happens if you run a blocking CPU-bound or synchronous I/O call directly inside an `async def` FastAPI route?",
+    "question_format": "mcq",
+    "options": [
+      "FastAPI automatically moves it to a GPU",
+      "It blocks the ASGI event loop, stalling other concurrent requests",
+      "It executes faster than async I/O",
+      "It raises a 422 error"
+    ],
+    "correct_answer": "It blocks the ASGI event loop, stalling other concurrent requests",
+    "explanation": "Blocking calls in `async def` freeze the event loop; synchronous routes (`def`) run in a threadpool.",
+    "marks": 3,
+    "concept": "ASGI event loop behavior"
+  },
+  {
+    "id": "STAT-BEG-01",
+    "skill": "Statistics",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Beginner",
+    "question_text": "Which measure of central tendency is least affected by extreme outliers?",
+    "question_format": "mcq",
+    "options": [
+      "Mean",
+      "Median",
+      "Range",
+      "Variance"
+    ],
+    "correct_answer": "Median",
+    "explanation": "The median depends only on the middle rank(s), making it robust to extreme values.",
+    "marks": 1,
+    "concept": "Robust central tendency"
+  },
+  {
+    "id": "STAT-INT-01",
+    "skill": "Statistics",
+    "topic": "Hypothesis Testing",
+    "difficulty": "Intermediate",
+    "question_text": "In hypothesis testing, what does a p-value represent?",
+    "question_format": "mcq",
+    "options": [
+      "The probability that the null hypothesis is true",
+      "The probability of observing data at least as extreme as the sample, assuming the null hypothesis is true",
+      "The percentage of missing data",
+      "The model's R-squared score"
+    ],
+    "correct_answer": "The probability of observing data at least as extreme as the sample, assuming the null hypothesis is true",
+    "explanation": "A p-value is a conditional probability under H0, not P(H0 | data).",
+    "marks": 2,
+    "concept": "p-value interpretation"
+  },
+  {
+    "id": "STAT-ADV-01",
+    "skill": "Statistics",
+    "topic": "Correlation & Causation",
+    "difficulty": "Advanced",
+    "question_text": "Why might two variables show a strong Pearson correlation of 0.92 even without a causal relationship?",
+    "question_format": "mcq",
+    "options": [
+      "A confounding variable may drive both, or the relationship may be spurious",
+      "Pearson correlation only measures categorical data",
+      "Values above 0.9 always indicate causation",
+      "Correlation is undefined for positive numbers"
+    ],
+    "correct_answer": "A confounding variable may drive both, or the relationship may be spurious",
+    "explanation": "Observational correlation can arise from confounders or coincidence; experiments establish causality.",
+    "marks": 3,
+    "concept": "Confounding and causality"
+  },
+  {
+    "id": "GIT-BEG-01",
+    "skill": "Git",
+    "topic": "Basics",
+    "difficulty": "Beginner",
+    "question_text": "Which Git command stages modified files for the next commit?",
+    "question_format": "mcq",
+    "options": [
+      "git commit",
+      "git add",
+      "git push",
+      "git branch"
+    ],
+    "correct_answer": "git add",
+    "explanation": "`git add` moves changes from the working tree into the staging area (index).",
+    "marks": 1,
+    "concept": "Git staging area"
+  },
+  {
+    "id": "GIT-INT-01",
+    "skill": "Git",
+    "topic": "Branching",
+    "difficulty": "Intermediate",
+    "question_text": "What is the key difference between `git merge` and `git rebase`?",
+    "question_format": "mcq",
+    "options": [
+      "Merge preserves branch history with a merge commit; rebase replays commits linearly onto a new base",
+      "Rebase deletes all commits",
+      "Merge rewrites remote history automatically",
+      "They produce identical commit graphs"
+    ],
+    "correct_answer": "Merge preserves branch history with a merge commit; rebase replays commits linearly onto a new base",
+    "explanation": "Rebase creates a linear history by rewriting commit parents, whereas merge joins histories.",
+    "marks": 2,
+    "concept": "Branch integration strategies"
+  },
+  {
+    "id": "CLOUD-BEG-01",
+    "skill": "Cloud & DevOps",
+    "topic": "Containers",
+    "difficulty": "Beginner",
+    "question_text": "What is the primary purpose of a `Dockerfile`?",
+    "question_format": "mcq",
+    "options": [
+      "To store SQLite user passwords",
+      "To define reproducible instructions for building a container image",
+      "To replace Git version control",
+      "To render React components"
+    ],
+    "correct_answer": "To define reproducible instructions for building a container image",
+    "explanation": "A Dockerfile specifies base image, dependencies, and startup commands.",
+    "marks": 1,
+    "concept": "Container image definition"
+  },
+  {
+    "id": "CLOUD-INT-01",
+    "skill": "Cloud & DevOps",
+    "topic": "CI/CD",
+    "difficulty": "Intermediate",
+    "question_text": "What does Continuous Integration (CI) automate when developers push code?",
+    "question_format": "mcq",
+    "options": [
+      "Manual server restarts",
+      "Automated builds, linting, and test suites on every commit or PR",
+      "Writing user resumes",
+      "Buying cloud servers"
+    ],
+    "correct_answer": "Automated builds, linting, and test suites on every commit or PR",
+    "explanation": "CI catches integration regressions early through automated verification.",
+    "marks": 2,
+    "concept": "CI pipeline automation"
+  },
+  {
+    "id": "COMM-BEG-01",
+    "skill": "Communication",
+    "topic": "Technical Writing",
+    "difficulty": "Beginner",
+    "question_text": "When presenting a technical project to non-technical stakeholders, what should you lead with?",
+    "question_format": "mcq",
+    "options": [
+      "Low-level database index definitions",
+      "The problem solved, business/user impact, and key outcomes",
+      "Every line of Python code",
+      "Compiler warnings"
+    ],
+    "correct_answer": "The problem solved, business/user impact, and key outcomes",
+    "explanation": "Audience-tailored communication leads with value and outcomes before technical depth.",
+    "marks": 1,
+    "concept": "Stakeholder communication"
+  },
+  {
+    "id": "COMM-INT-01",
+    "skill": "Communication",
+    "topic": "Code Review",
+    "difficulty": "Intermediate",
+    "question_text": "What characterizes constructive code review feedback?",
+    "question_format": "mcq",
+    "options": [
+      "Vague criticism like 'this is bad'",
+      "Specific, actionable suggestions focused on code correctness, clarity, and rationale",
+      "Rewriting the entire PR without explanation",
+      "Approving without reading"
+    ],
+    "correct_answer": "Specific, actionable suggestions focused on code correctness, clarity, and rationale",
+    "explanation": "Effective reviews focus on the code, explain why, and offer concrete improvements.",
+    "marks": 2,
+    "concept": "Collaborative engineering"
+  },
+  {
+    "id": "ML-INT-04",
+    "skill": "Machine Learning",
+    "topic": "Clustering",
+    "difficulty": "Intermediate",
+    "question_text": "Scenario: You run K-Means on features where Annual Income ranges from 20,000 to 200,000 and Age ranges from 18 to 70. What happens if you skip feature scaling?",
+    "question_format": "scenario",
+    "options": [
+      "Age will dominate the Euclidean distance calculation",
+      "Annual Income will dominate Euclidean distance, making Age nearly irrelevant",
+      "K-Means automatically normalizes all features",
+      "K-Means will switch to cosine distance"
+    ],
+    "correct_answer": "Annual Income will dominate Euclidean distance, making Age nearly irrelevant",
+    "explanation": "K-Means relies on Euclidean distance, which is sensitive to feature scale.",
+    "marks": 2,
+    "concept": "Distance-based scaling"
+  },
+  {
+    "id": "DA-INT-03",
+    "skill": "Data Analysis",
+    "topic": "Exploratory Data Analysis",
+    "difficulty": "Intermediate",
+    "question_text": "Scenario: A numeric column has a mean of 85,000 and a median of 42,000. What does this indicate about the distribution?",
+    "question_format": "scenario",
+    "options": [
+      "Left-skewed distribution",
+      "Right-skewed distribution with high-value outliers",
+      "Perfectly symmetric normal distribution",
+      "Uniform distribution"
+    ],
+    "correct_answer": "Right-skewed distribution with high-value outliers",
+    "explanation": "Extreme high values pull the mean above the median.",
+    "marks": 2,
+    "concept": "Skewness and summary stats"
+  },
+  {
+    "id": "DA-INT-04",
+    "skill": "Data Analysis",
+    "topic": "Data Cleaning",
+    "difficulty": "Intermediate",
+    "question_text": "When merging two DataFrames `df_users` and `df_orders` on `user_id`, which `how` parameter keeps all users even if they have zero orders?",
+    "question_format": "practical",
+    "options": [
+      "how='inner'",
+      "how='left'",
+      "how='right'",
+      "how='cross'"
+    ],
+    "correct_answer": "how='left'",
+    "explanation": "A left merge preserves all rows from the left DataFrame (`df_users`).",
+    "marks": 2,
+    "concept": "Pandas merge semantics"
+  },
+  {
+    "id": "DA-ADV-02",
+    "skill": "Data Analysis",
+    "topic": "Performance",
+    "difficulty": "Advanced",
+    "question_text": "You have a 5M-row CSV where a `status` column has only 4 unique string values. Which Pandas optimization drastically reduces memory usage?",
+    "question_format": "practical",
+    "options": [
+      "Convert `status` to `object` dtype",
+      "Convert `status` to `category` dtype",
+      "Duplicate the index",
+      "Use `df.apply(str)`"
+    ],
+    "correct_answer": "Convert `status` to `category` dtype",
+    "explanation": "Categorical dtype stores integer codes referencing a small dictionary of unique strings.",
+    "marks": 3,
+    "concept": "Memory optimization"
+  },
+  {
+    "id": "NLP-INT-03",
+    "skill": "NLP",
+    "topic": "Evaluation",
+    "difficulty": "Intermediate",
+    "question_text": "Scenario: In a spam classifier, you want to minimize legitimate emails being falsely flagged as spam. Which metric should you prioritize?",
+    "question_format": "scenario",
+    "options": [
+      "Recall",
+      "Precision",
+      "Training Loss",
+      "Vocabulary Size"
+    ],
+    "correct_answer": "Precision",
+    "explanation": "High precision minimizes false positives (legitimate emails marked as spam).",
+    "marks": 2,
+    "concept": "Precision vs Recall tradeoffs"
+  },
+  {
+    "id": "NLP-ADV-02",
+    "skill": "NLP",
+    "topic": "Sequence Modeling",
+    "difficulty": "Advanced",
+    "question_text": "Why do subword tokenizers (like BPE or WordPiece) outperform word-level tokenizers in modern language models?",
+    "question_format": "conceptual",
+    "options": [
+      "They eliminate out-of-vocabulary (OOV) failures while keeping vocabulary size bounded",
+      "They remove all punctuation",
+      "They only work on English",
+      "They double the embedding dimension"
+    ],
+    "correct_answer": "They eliminate out-of-vocabulary (OOV) failures while keeping vocabulary size bounded",
+    "explanation": "Rare or unseen words are decomposed into known frequent subword units.",
+    "marks": 3,
+    "concept": "Subword tokenization"
+  },
+  {
+    "id": "DL-INT-03",
+    "skill": "Deep Learning",
+    "topic": "Optimization",
+    "difficulty": "Intermediate",
+    "question_text": "How does the Adam optimizer improve upon standard Stochastic Gradient Descent (SGD)?",
+    "question_format": "conceptual",
+    "options": [
+      "It removes the need for backpropagation",
+      "It combines momentum (first moment) with adaptive per-parameter learning rates (second moment)",
+      "It always sets learning rate to 1.0",
+      "It trains without mini-batches"
+    ],
+    "correct_answer": "It combines momentum (first moment) with adaptive per-parameter learning rates (second moment)",
+    "explanation": "Adam tracks exponentially decaying averages of past gradients and squared gradients.",
+    "marks": 2,
+    "concept": "Adaptive optimizers"
+  },
+  {
+    "id": "DL-ADV-02",
+    "skill": "Deep Learning",
+    "topic": "Training Stability",
+    "difficulty": "Advanced",
+    "question_text": "Scenario: During RNN training on long sequences, gradients grow exponentially and weights become NaN. Which technique directly mitigates this?",
+    "question_format": "scenario",
+    "options": [
+      "Gradient clipping",
+      "Increasing batch size to 1",
+      "Removing activation functions",
+      "Disabling weight decay"
+    ],
+    "correct_answer": "Gradient clipping",
+    "explanation": "Gradient clipping caps the norm or value of gradients to prevent exploding gradients.",
+    "marks": 3,
+    "concept": "Exploding gradients"
+  },
+  {
+    "id": "JS-INT-02",
+    "skill": "JavaScript",
+    "topic": "Array Methods",
+    "difficulty": "Intermediate",
+    "question_text": "Code output: What does `[1, 2, 3].map(x => x * 2).filter(x => x > 2)` return?",
+    "question_format": "code_output",
+    "options": [
+      "[2, 4, 6]",
+      "[4, 6]",
+      "[6]",
+      "[2, 4]"
+    ],
+    "correct_answer": "[4, 6]",
+    "explanation": "`map` produces `[2, 4, 6]`, and `filter` keeps elements > 2.",
+    "marks": 2,
+    "concept": "Functional array pipelines"
+  },
+  {
+    "id": "JS-ADV-02",
+    "skill": "JavaScript",
+    "topic": "Event Loop",
+    "difficulty": "Advanced",
+    "question_text": "In the JavaScript event loop, which queue has higher execution priority after the current call stack clears?",
+    "question_format": "conceptual",
+    "options": [
+      "Macrotask queue (setTimeout)",
+      "Microtask queue (Promise.then)",
+      "UI Paint queue",
+      "Network I/O queue"
+    ],
+    "correct_answer": "Microtask queue (Promise.then)",
+    "explanation": "All pending microtasks drain completely before the next macrotask is picked.",
+    "marks": 3,
+    "concept": "Microtasks vs Macrotasks"
+  },
+  {
+    "id": "REACT-INT-02",
+    "skill": "React",
+    "topic": "State Management",
+    "difficulty": "Intermediate",
+    "question_text": "Scenario: When calling `setCount(count + 1)` twice synchronously in one event handler, why does `count` often increment only by 1?",
+    "question_format": "scenario",
+    "options": [
+      "React forbids calling setState twice",
+      "Both calls close over the same `count` snapshot; functional updates `setCount(c => c + 1)` are needed",
+      "JavaScript ignores the second line",
+      "State updates only happen on page reload"
+    ],
+    "correct_answer": "Both calls close over the same `count` snapshot; functional updates `setCount(c => c + 1)` are needed",
+    "explanation": "Functional updater callbacks receive the latest queued state.",
+    "marks": 2,
+    "concept": "State batching and closures"
+  },
+  {
+    "id": "REACT-ADV-02",
+    "skill": "React",
+    "topic": "Effects & Cleanup",
+    "difficulty": "Advanced",
+    "question_text": "Why should you return a cleanup function from `useEffect` when subscribing to a WebSocket or `setInterval`?",
+    "question_format": "practical",
+    "options": [
+      "To speed up CSS rendering",
+      "To prevent memory leaks and duplicate listeners when the component unmounts or re-runs",
+      "To trigger a full page refresh",
+      "To bypass React StrictMode"
+    ],
+    "correct_answer": "To prevent memory leaks and duplicate listeners when the component unmounts or re-runs",
+    "explanation": "React invokes the cleanup function before re-running the effect or unmounting.",
+    "marks": 3,
+    "concept": "Effect lifecycle cleanup"
+  },
+  {
+    "id": "DSA-INT-02",
+    "skill": "Data Structures & Algorithms",
+    "topic": "Hash Maps",
+    "difficulty": "Intermediate",
+    "question_text": "What is the optimal time complexity to solve the Two-Sum problem on an unsorted array using a hash map?",
+    "question_format": "practical",
+    "options": [
+      "O(n^2)",
+      "O(n log n)",
+      "O(n)",
+      "O(1)"
+    ],
+    "correct_answer": "O(n)",
+    "explanation": "A single pass checks if `target - num` exists in the hash map in O(1) average time per element.",
+    "marks": 2,
+    "concept": "Hash map complement lookup"
+  },
+  {
+    "id": "DSA-ADV-02",
+    "skill": "Data Structures & Algorithms",
+    "topic": "Trees & Graphs",
+    "difficulty": "Advanced",
+    "question_text": "Which traversal of a Binary Search Tree (BST) visits nodes in non-decreasing sorted order?",
+    "question_format": "conceptual",
+    "options": [
+      "Pre-order",
+      "In-order",
+      "Post-order",
+      "Level-order"
+    ],
+    "correct_answer": "In-order",
+    "explanation": "In-order (Left -> Root -> Right) visits BST keys in ascending order.",
+    "marks": 3,
+    "concept": "BST properties"
+  },
+  {
+    "id": "FASTAPI-INT-02",
+    "skill": "FastAPI",
+    "topic": "Security",
+    "difficulty": "Intermediate",
+    "question_text": "Which HTTP status code should a FastAPI endpoint return when a valid JWT is missing or expired?",
+    "question_format": "practical",
+    "options": [
+      "200 OK",
+      "400 Bad Request",
+      "401 Unauthorized",
+      "500 Internal Server Error"
+    ],
+    "correct_answer": "401 Unauthorized",
+    "explanation": "401 indicates missing or invalid authentication credentials.",
+    "marks": 2,
+    "concept": "REST auth status codes"
+  },
+  {
+    "id": "FASTAPI-ADV-02",
+    "skill": "FastAPI",
+    "topic": "Database Sessions",
+    "difficulty": "Advanced",
+    "question_text": "Why do FastAPI `get_db()` dependencies use `yield db` inside a `try ... finally: db.close()` block?",
+    "question_format": "practical",
+    "options": [
+      "To guarantee the database connection is returned to the pool even if the endpoint raises an exception",
+      "To cache all SQL rows in browser memory",
+      "To disable transactions",
+      "To bypass Pydantic validation"
+    ],
+    "correct_answer": "To guarantee the database connection is returned to the pool even if the endpoint raises an exception",
+    "explanation": "FastAPI executes code after `yield` as teardown after the response is sent or an error occurs.",
+    "marks": 3,
+    "concept": "Yield dependency teardown"
+  },
+  {
+    "id": "STAT-INT-02",
+    "skill": "Statistics",
+    "topic": "Probability",
+    "difficulty": "Intermediate",
+    "question_text": "Scenario: A disease test has 99% sensitivity and 95% specificity, but only 0.1% of the population has the disease. Why is a positive test often a false positive?",
+    "question_format": "scenario",
+    "options": [
+      "Base-rate fallacy (Bayes' theorem): low prior probability means false positives outnumber true positives",
+      "Sensitivity and specificity must sum to 100%",
+      "Standard deviation is zero",
+      "The sample size is too large"
+    ],
+    "correct_answer": "Base-rate fallacy (Bayes' theorem): low prior probability means false positives outnumber true positives",
+    "explanation": "By Bayes' rule, posterior probability depends heavily on the prior prevalence.",
+    "marks": 2,
+    "concept": "Bayes' theorem & base rates"
+  },
+  {
+    "id": "STAT-ADV-02",
+    "skill": "Statistics",
+    "topic": "Inference",
+    "difficulty": "Advanced",
+    "question_text": "What does the Central Limit Theorem (CLT) state about the sampling distribution of the sample mean?",
+    "question_format": "conceptual",
+    "options": [
+      "It approaches a normal distribution as sample size grows, regardless of the population's original distribution (given finite variance)",
+      "Every dataset is normally distributed",
+      "Sample variance equals population mean",
+      "Outliers have no effect on small samples"
+    ],
+    "correct_answer": "It approaches a normal distribution as sample size grows, regardless of the population's original distribution (given finite variance)",
+    "explanation": "CLT underpins confidence intervals and hypothesis tests on sample means.",
+    "marks": 3,
+    "concept": "Central Limit Theorem"
+  },
+  {
+    "id": "GIT-INT-02",
+    "skill": "Git",
+    "topic": "Undoing Changes",
+    "difficulty": "Intermediate",
+    "question_text": "On a shared remote branch already pushed to teammates, which command safely undoes a bad commit without rewriting history?",
+    "question_format": "scenario",
+    "options": [
+      "git reset --hard HEAD~1",
+      "git revert <commit>",
+      "git push --force",
+      "git clean -fd"
+    ],
+    "correct_answer": "git revert <commit>",
+    "explanation": "`git revert` creates a new inverse commit, preserving shared commit history.",
+    "marks": 2,
+    "concept": "Safe history reversal"
+  },
+  {
+    "id": "GIT-ADV-01",
+    "skill": "Git",
+    "topic": "Debugging",
+    "difficulty": "Advanced",
+    "question_text": "Which Git command uses binary search across commit history to locate the exact commit that introduced a bug?",
+    "question_format": "practical",
+    "options": [
+      "git blame",
+      "git bisect",
+      "git reflog",
+      "git cherry-pick"
+    ],
+    "correct_answer": "git bisect",
+    "explanation": "`git bisect` performs O(log n) binary search between known good and bad commits.",
+    "marks": 3,
+    "concept": "Binary search debugging"
+  },
+  {
+    "id": "CLOUD-INT-02",
+    "skill": "Cloud & DevOps",
+    "topic": "Containers",
+    "difficulty": "Intermediate",
+    "question_text": "Why should you copy `requirements.txt` and run `pip install` BEFORE copying application source code in a Dockerfile?",
+    "question_format": "practical",
+    "options": [
+      "Docker layer caching skips reinstalling dependencies when only app source code changes",
+      "Docker refuses to copy Python files first",
+      "It shrinks the Python interpreter",
+      "It disables caching"
+    ],
+    "correct_answer": "Docker layer caching skips reinstalling dependencies when only app source code changes",
+    "explanation": "Ordering stable layers before frequently changing layers speeds up builds.",
+    "marks": 2,
+    "concept": "Docker layer caching"
+  },
+  {
+    "id": "CLOUD-ADV-01",
+    "skill": "Cloud & DevOps",
+    "topic": "Deployment Architecture",
+    "difficulty": "Advanced",
+    "question_text": "Scenario: You deploy a FastAPI app on a cloud host with ephemeral container storage. Why should you avoid SQLite for production data?",
+    "question_format": "scenario",
+    "options": [
+      "Ephemeral disks wipe local SQLite files on redeploys or restarts; managed PostgreSQL persists data reliably",
+      "SQLite does not support SELECT queries",
+      "PostgreSQL runs in the browser",
+      "FastAPI cannot connect to PostgreSQL"
+    ],
+    "correct_answer": "Ephemeral disks wipe local SQLite files on redeploys or restarts; managed PostgreSQL persists data reliably",
+    "explanation": "Cloud PaaS containers are ephemeral; external managed databases ensure durability.",
+    "marks": 3,
+    "concept": "Stateless cloud persistence"
+  },
+  {
+    "id": "COMM-INT-02",
+    "skill": "Communication",
+    "topic": "Problem Framing",
+    "difficulty": "Intermediate",
+    "question_text": "When documenting an AI/ML system for technical reviewers, what makes model metrics trustworthy and actionable?",
+    "question_format": "conceptual",
+    "options": [
+      "Reporting only training accuracy",
+      "Stating evaluation split, baseline comparison, limitations, and confidence/uncertainty",
+      "Hiding failure cases",
+      "Using buzzwords without numbers"
+    ],
+    "correct_answer": "Stating evaluation split, baseline comparison, limitations, and confidence/uncertainty",
+    "explanation": "Transparent evaluation builds credibility and enables informed decisions.",
+    "marks": 2,
+    "concept": "Explainable AI reporting"
+  },
+  {
+    "id": "CD-BEG-02",
+    "skill": "Cloud & DevOps",
+    "topic": "Linux & CLI",
+    "difficulty": "Beginner",
+    "question_text": "Which Linux command displays currently running processes along with their CPU and memory usage in real time?",
+    "question_format": "mcq",
+    "options": [
+      "top",
+      "mkdir",
+      "chmod",
+      "grep"
+    ],
+    "correct_answer": "top",
+    "explanation": "`top` (or `htop`) provides a live view of running processes, CPU, and memory utilization.",
+    "marks": 1,
+    "concept": "Process monitoring"
+  },
+  {
+    "id": "CD-INT-03",
+    "skill": "Cloud & DevOps",
+    "topic": "CI/CD Pipelines",
+    "difficulty": "Intermediate",
+    "question_text": "In a CI/CD pipeline, why should automated tests and linting run before the build/deploy stage?",
+    "question_format": "conceptual",
+    "options": [
+      "To catch regressions early and prevent broken artifacts from being deployed",
+      "To increase cloud billing",
+      "Because Docker cannot build code without pytest",
+      "To bypass version control"
+    ],
+    "correct_answer": "To catch regressions early and prevent broken artifacts from being deployed",
+    "explanation": "Failing fast on tests and lint checks ensures only verified code proceeds to packaging and deployment.",
+    "marks": 2,
+    "concept": "Continuous Integration quality gates"
+  },
+  {
+    "id": "CD-ADV-02",
+    "skill": "Cloud & DevOps",
+    "topic": "Kubernetes & Scaling",
+    "difficulty": "Advanced",
+    "question_text": "In Kubernetes, what is the purpose of a Readiness Probe compared to a Liveness Probe?",
+    "question_format": "conceptual",
+    "options": [
+      "Readiness stops traffic from reaching a Pod until it is ready, whereas Liveness restarts an unhealthy/deadlocked container",
+      "Readiness deletes the cluster, whereas Liveness scales nodes",
+      "Both do the exact same thing",
+      "Liveness only runs during image build"
+    ],
+    "correct_answer": "Readiness stops traffic from reaching a Pod until it is ready, whereas Liveness restarts an unhealthy/deadlocked container",
+    "explanation": "Readiness probes control Service endpoint routing; Liveness probes trigger container restarts when a process is stuck.",
+    "marks": 3,
+    "concept": "Container health checks"
+  },
+  {
+    "id": "CD-ADV-03",
+    "skill": "Cloud & DevOps",
+    "topic": "Infrastructure & Security",
+    "difficulty": "Advanced",
+    "question_text": "Scenario: Your containerized API needs database credentials in production. What is the safest approach?",
+    "question_format": "scenario",
+    "options": [
+      "Inject secrets at runtime via environment variables or a managed Secrets Manager, never baking them into the Docker image",
+      "Commit `.env` into Git so every developer has it",
+      "Hardcode credentials in `Dockerfile` ENV instructions",
+      "Store passwords in frontend localStorage"
+    ],
+    "correct_answer": "Inject secrets at runtime via environment variables or a managed Secrets Manager, never baking them into the Docker image",
+    "explanation": "Baking secrets into images or Git exposes them in image layers and commit history; runtime secret injection keeps them isolated.",
+    "marks": 3,
+    "concept": "Secrets management in cloud deployments"
+  },
+  {
+    "id": "COMM-BEG-02",
+    "skill": "Communication",
+    "topic": "Technical Writing",
+    "difficulty": "Beginner",
+    "question_text": "What is the primary purpose of a well-structured README.md in a software repository?",
+    "question_format": "mcq",
+    "options": [
+      "To explain what the project does, how to install/run it, and how to test or use it",
+      "To store database passwords",
+      "To replace unit tests",
+      "To list every line of source code"
+    ],
+    "correct_answer": "To explain what the project does, how to install/run it, and how to test or use it",
+    "explanation": "A clear README enables teammates and reviewers to understand, set up, and verify the project quickly.",
+    "marks": 1,
+    "concept": "Project documentation"
+  },
+  {
+    "id": "COMM-INT-03",
+    "skill": "Communication",
+    "topic": "Code Reviews",
+    "difficulty": "Intermediate",
+    "question_text": "Which practice makes code review feedback constructive and actionable?",
+    "question_format": "conceptual",
+    "options": [
+      "Commenting on the code behavior with specific reasoning and suggested improvements rather than criticizing the author",
+      "Writing 'this is bad' without explanation",
+      "Approving pull requests without reading them",
+      "Rewriting the entire PR silently without telling the author"
+    ],
+    "correct_answer": "Commenting on the code behavior with specific reasoning and suggested improvements rather than criticizing the author",
+    "explanation": "Objective, specific feedback improves code quality while maintaining psychological safety and team velocity.",
+    "marks": 2,
+    "concept": "Constructive peer review"
+  },
+  {
+    "id": "COMM-INT-04",
+    "skill": "Communication",
+    "topic": "Stakeholder Alignment",
+    "difficulty": "Intermediate",
+    "question_text": "When presenting a technical delay or risk to a non-technical stakeholder, what should you lead with?",
+    "question_format": "scenario",
+    "options": [
+      "Business impact, root cause in plain language, and concrete mitigation options",
+      "Low-level stack traces and compiler flags",
+      "Blaming another team",
+      "Waiting until after the deadline passes"
+    ],
+    "correct_answer": "Business impact, root cause in plain language, and concrete mitigation options",
+    "explanation": "Decision-makers need clear impact, transparent status, and actionable options to trade off scope or timeline.",
+    "marks": 2,
+    "concept": "Executive communication"
+  },
+  {
+    "id": "COMM-ADV-01",
+    "skill": "Communication",
+    "topic": "Architecture Proposals",
+    "difficulty": "Advanced",
+    "question_text": "What makes an Architecture Decision Record (ADR) valuable for a growing engineering team?",
+    "question_format": "conceptual",
+    "options": [
+      "It captures the context, alternatives considered, trade-offs, and rationale behind a key technical decision",
+      "It only lists the final library version without reasons",
+      "It is deleted after the sprint ends",
+      "It prevents future refactoring"
+    ],
+    "correct_answer": "It captures the context, alternatives considered, trade-offs, and rationale behind a key technical decision",
+    "explanation": "ADRs preserve institutional memory so future engineers understand why a design was chosen and when to revisit it.",
+    "marks": 3,
+    "concept": "Technical decision documentation"
+  },
+  {
+    "id": "COMM-ADV-02",
+    "skill": "Communication",
+    "topic": "Incident Communication",
+    "difficulty": "Advanced",
+    "question_text": "During a blameless postmortem after a production outage, what is the primary goal?",
+    "question_format": "scenario",
+    "options": [
+      "Identify systemic gaps in tooling, monitoring, or processes and define concrete preventative action items",
+      "Assign personal blame to the engineer who merged the commit",
+      "Hide the incident from leadership",
+      "Eliminate all code deployments permanently"
+    ],
+    "correct_answer": "Identify systemic gaps in tooling, monitoring, or processes and define concrete preventative action items",
+    "explanation": "Blameless postmortems focus on system resilience and root-cause remediation rather than individual fault.",
+    "marks": 3,
+    "concept": "Blameless postmortems"
+  },
+  {
+    "id": "DSA-BEG-02",
+    "skill": "Data Structures & Algorithms",
+    "topic": "Stacks & Queues",
+    "difficulty": "Beginner",
+    "question_text": "Which data structure follows the FIFO (First-In, First-Out) principle?",
+    "question_format": "mcq",
+    "options": [
+      "Queue",
+      "Stack",
+      "Binary Search Tree",
+      "Hash Set"
+    ],
+    "correct_answer": "Queue",
+    "explanation": "A Queue processes elements in the exact order they arrive (First-In, First-Out), whereas a Stack is LIFO.",
+    "marks": 1,
+    "concept": "Linear data structures"
+  },
+  {
+    "id": "DSA-INT-03",
+    "skill": "Data Structures & Algorithms",
+    "topic": "Sorting & Searching",
+    "difficulty": "Intermediate",
+    "question_text": "What is the worst-case time complexity of Binary Search on a sorted array of n elements?",
+    "question_format": "mcq",
+    "options": [
+      "O(log n)",
+      "O(1)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "correct_answer": "O(log n)",
+    "explanation": "Binary Search halves the search space at each comparison, yielding O(log n) worst-case time.",
+    "marks": 2,
+    "concept": "Divide-and-conquer search"
+  },
+  {
+    "id": "DSA-ADV-03",
+    "skill": "Data Structures & Algorithms",
+    "topic": "Dynamic Programming",
+    "difficulty": "Advanced",
+    "question_text": "Which two properties must a problem exhibit for Dynamic Programming to be applicable?",
+    "question_format": "conceptual",
+    "options": [
+      "Overlapping subproblems and optimal substructure",
+      "Greedy choice property and unsorted input",
+      "Constant space and O(1) time",
+      "Cycles in the dependency graph"
+    ],
+    "correct_answer": "Overlapping subproblems and optimal substructure",
+    "explanation": "DP caches solutions to repeated subproblems and builds the global optimum from optimal subproblem solutions.",
+    "marks": 3,
+    "concept": "Dynamic Programming foundations"
+  },
+  {
+    "id": "DL-BEG-02",
+    "skill": "Deep Learning",
+    "topic": "Loss Functions",
+    "difficulty": "Beginner",
+    "question_text": "Which loss function is standard for multi-class classification with softmax probabilities?",
+    "question_format": "mcq",
+    "options": [
+      "Cross-Entropy Loss",
+      "Mean Absolute Error",
+      "Cosine Distance",
+      "Hinge Margin Only"
+    ],
+    "correct_answer": "Cross-Entropy Loss",
+    "explanation": "Categorical Cross-Entropy measures the divergence between predicted class probabilities and true labels.",
+    "marks": 1,
+    "concept": "Classification objectives"
+  },
+  {
+    "id": "DL-ADV-03",
+    "skill": "Deep Learning",
+    "topic": "Training Stability",
+    "difficulty": "Advanced",
+    "question_text": "Why do residual (skip) connections in ResNets help train very deep neural networks?",
+    "question_format": "conceptual",
+    "options": [
+      "They provide direct gradient pathways during backpropagation, mitigating vanishing gradients and degradation",
+      "They remove all non-linear activations",
+      "They double the dataset size",
+      "They replace the optimizer"
+    ],
+    "correct_answer": "They provide direct gradient pathways during backpropagation, mitigating vanishing gradients and degradation",
+    "explanation": "Skip connections allow gradients to flow unimpeded across layers and make learning identity mappings easy.",
+    "marks": 3,
+    "concept": "Residual architectures"
+  },
+  {
+    "id": "FA-BEG-02",
+    "skill": "FastAPI",
+    "topic": "HTTP & Routing",
+    "difficulty": "Beginner",
+    "question_text": "In FastAPI, which HTTP status code is conventionally returned when a POST request successfully creates a new resource?",
+    "question_format": "mcq",
+    "options": [
+      "201 Created",
+      "404 Not Found",
+      "401 Unauthorized",
+      "500 Internal Server Error"
+    ],
+    "correct_answer": "201 Created",
+    "explanation": "HTTP 201 indicates that a request succeeded and resulted in a new resource being created.",
+    "marks": 1,
+    "concept": "REST status semantics"
+  },
+  {
+    "id": "FA-INT-03",
+    "skill": "FastAPI",
+    "topic": "Validation & Schemas",
+    "difficulty": "Intermediate",
+    "question_text": "What happens automatically in FastAPI when an incoming JSON request body fails Pydantic schema validation?",
+    "question_format": "conceptual",
+    "options": [
+      "FastAPI returns HTTP 422 Unprocessable Entity with structured field-level error details",
+      "FastAPI silently ignores invalid fields and returns 200",
+      "FastAPI crashes the Uvicorn server",
+      "FastAPI converts the request to a GET"
+    ],
+    "correct_answer": "FastAPI returns HTTP 422 Unprocessable Entity with structured field-level error details",
+    "explanation": "FastAPI integrates Pydantic to validate request payloads and automatically emit 422 validation errors.",
+    "marks": 2,
+    "concept": "Automatic request validation"
+  },
+  {
+    "id": "FA-ADV-03",
+    "skill": "FastAPI",
+    "topic": "Async & Concurrency",
+    "difficulty": "Advanced",
+    "question_text": "Scenario: You call a synchronous blocking CPU-heavy or blocking-I/O library inside an `async def` FastAPI endpoint. What is the risk?",
+    "question_format": "scenario",
+    "options": [
+      "It blocks the single asyncio event loop, stalling all other concurrent requests",
+      "It automatically spawns a GPU thread",
+      "It speeds up other requests",
+      "It bypasses CORS middleware"
+    ],
+    "correct_answer": "It blocks the single asyncio event loop, stalling all other concurrent requests",
+    "explanation": "Blocking calls inside `async def` freeze the event loop; use `def` (threadpool) or `run_in_threadpool` for blocking work.",
+    "marks": 3,
+    "concept": "ASGI event loop safety"
+  },
+  {
+    "id": "GIT-BEG-02",
+    "skill": "Git",
+    "topic": "Basic Workflow",
+    "difficulty": "Beginner",
+    "question_text": "Which command stages modified files for the next Git commit?",
+    "question_format": "mcq",
+    "options": [
+      "git add",
+      "git push",
+      "git clone",
+      "git log"
+    ],
+    "correct_answer": "git add",
+    "explanation": "`git add` moves working-tree changes into the staging area (index) before `git commit`.",
+    "marks": 1,
+    "concept": "Staging area"
+  },
+  {
+    "id": "GIT-INT-03",
+    "skill": "Git",
+    "topic": "Inspecting History",
+    "difficulty": "Intermediate",
+    "question_text": "What is the difference between `git fetch` and `git pull`?",
+    "question_format": "conceptual",
+    "options": [
+      "`git fetch` downloads remote changes without modifying your working branch, while `git pull` fetches and merges/rebases them",
+      "`git pull` deletes local branches",
+      "`git fetch` pushes commits to origin",
+      "They are identical aliases"
+    ],
+    "correct_answer": "`git fetch` downloads remote changes without modifying your working branch, while `git pull` fetches and merges/rebases them",
+    "explanation": "`git fetch` safely updates remote-tracking refs so you can inspect changes before integrating.",
+    "marks": 2,
+    "concept": "Remote synchronization"
+  },
+  {
+    "id": "GIT-ADV-02",
+    "skill": "Git",
+    "topic": "Safe History Recovery",
+    "difficulty": "Advanced",
+    "question_text": "Why is `git revert <commit>` preferred over `git reset --hard` on a shared `main` branch?",
+    "question_format": "conceptual",
+    "options": [
+      "`git revert` creates a new commit that undoes changes without rewriting shared history",
+      "`git revert` deletes the repository",
+      "`git reset --hard` cannot undo commits",
+      "`git revert` only works offline"
+    ],
+    "correct_answer": "`git revert` creates a new commit that undoes changes without rewriting shared history",
+    "explanation": "Rewriting published history forces teammates to reconcile diverged commits; `git revert` preserves linear shared history.",
+    "marks": 3,
+    "concept": "Non-destructive rollback"
+  },
+  {
+    "id": "GIT-ADV-03",
+    "skill": "Git",
+    "topic": "Debugging with Git",
+    "difficulty": "Advanced",
+    "question_text": "Which Git command uses binary search across commit history to pinpoint the exact commit that introduced a bug?",
+    "question_format": "mcq",
+    "options": [
+      "git bisect",
+      "git stash",
+      "git cherry-pick",
+      "git blame"
+    ],
+    "correct_answer": "git bisect",
+    "explanation": "`git bisect` performs a binary search between a known good and bad commit in O(log n) steps.",
+    "marks": 3,
+    "concept": "History bisection"
+  },
+  {
+    "id": "JS-BEG-02",
+    "skill": "JavaScript",
+    "topic": "Equality & Types",
+    "difficulty": "Beginner",
+    "question_text": "What is the key difference between `==` and `===` in JavaScript?",
+    "question_format": "mcq",
+    "options": [
+      "`===` checks both value and type without coercion, while `==` performs type coercion",
+      "`==` is faster than `===`",
+      "`===` only compares strings",
+      "There is no difference"
+    ],
+    "correct_answer": "`===` checks both value and type without coercion, while `==` performs type coercion",
+    "explanation": "Strict equality (`===`) avoids subtle coercion bugs like `0 == ''` evaluating to `true`.",
+    "marks": 1,
+    "concept": "Strict vs loose equality"
+  },
+  {
+    "id": "JS-INT-03",
+    "skill": "JavaScript",
+    "topic": "Array Methods",
+    "difficulty": "Intermediate",
+    "question_text": "Which array method creates a new array containing only elements that satisfy a predicate function?",
+    "question_format": "mcq",
+    "options": [
+      "Array.prototype.filter",
+      "Array.prototype.forEach",
+      "Array.prototype.push",
+      "Array.prototype.sort"
+    ],
+    "correct_answer": "Array.prototype.filter",
+    "explanation": "`filter()` returns a new shallow-copied array with elements that pass the test, without mutating the original array.",
+    "marks": 2,
+    "concept": "Functional array transformations"
+  },
+  {
+    "id": "JS-ADV-03",
+    "skill": "JavaScript",
+    "topic": "Event Loop & Microtasks",
+    "difficulty": "Advanced",
+    "question_text": "In the JavaScript event loop, why does a resolved Promise.then callback execute before a setTimeout(..., 0) callback?",
+    "question_format": "conceptual",
+    "options": [
+      "Promise callbacks are queued in the microtask queue, which drains completely before the next macrotask (setTimeout)",
+      "setTimeout always waits at least 100ms",
+      "Promises execute on a separate OS thread before the main thread starts",
+      "setTimeout is deprecated in ES6"
+    ],
+    "correct_answer": "Promise callbacks are queued in the microtask queue, which drains completely before the next macrotask (setTimeout)",
+    "explanation": "After each macrotask finishes, the event loop flushes the entire microtask queue before picking up the next macrotask.",
+    "marks": 3,
+    "concept": "Microtask vs macrotask priority"
+  },
+  {
+    "id": "NLP-BEG-02",
+    "skill": "NLP",
+    "topic": "Preprocessing",
+    "difficulty": "Beginner",
+    "question_text": "What is the difference between stemming and lemmatization in text preprocessing?",
+    "question_format": "conceptual",
+    "options": [
+      "Stemming crudely chops word endings, whereas lemmatization uses vocabulary and morphological analysis to return a valid dictionary base form",
+      "Lemmatization removes all numbers",
+      "Stemming translates text into another language",
+      "They are identical operations"
+    ],
+    "correct_answer": "Stemming crudely chops word endings, whereas lemmatization uses vocabulary and morphological analysis to return a valid dictionary base form",
+    "explanation": "Lemmatization produces valid root words (e.g., 'better' -> 'good'), while stemming may produce non-words ('studi').",
+    "marks": 1,
+    "concept": "Text normalization"
+  },
+  {
+    "id": "NLP-ADV-03",
+    "skill": "NLP",
+    "topic": "Retrieval & RAG",
+    "difficulty": "Advanced",
+    "question_text": "In a Retrieval-Augmented Generation (RAG) pipeline, why is hybrid search (combining BM25/TF-IDF with dense embeddings) often superior to embeddings alone?",
+    "question_format": "scenario",
+    "options": [
+      "Lexical search captures exact identifiers, acronyms, and rare terms, while dense embeddings capture semantic paraphrasing",
+      "Hybrid search eliminates the need for chunking",
+      "Dense embeddings cannot be used with PDFs",
+      "BM25 generates natural language answers"
+    ],
+    "correct_answer": "Lexical search captures exact identifiers, acronyms, and rare terms, while dense embeddings capture semantic paraphrasing",
+    "explanation": "Combining sparse lexical matching with dense semantic similarity gives high recall on both exact keywords and concepts.",
+    "marks": 3,
+    "concept": "Hybrid retrieval"
+  },
+  {
+    "id": "REACT-BEG-02",
+    "skill": "React",
+    "topic": "Lists & Keys",
+    "difficulty": "Beginner",
+    "question_text": "Why should you provide a stable unique `key` prop (rather than array index) when rendering dynamic lists in React?",
+    "question_format": "conceptual",
+    "options": [
+      "React uses keys to match elements across renders so insertions, deletions, and reordering preserve component state accurately",
+      "Keys are required by HTML5",
+      "Array indexes cause TypeScript syntax errors",
+      "Keys automatically style list items"
+    ],
+    "correct_answer": "React uses keys to match elements across renders so insertions, deletions, and reordering preserve component state accurately",
+    "explanation": "Using array indexes on mutable lists can cause React to reuse wrong DOM/state instances when items shift.",
+    "marks": 1,
+    "concept": "Reconciliation & keys"
+  },
+  {
+    "id": "REACT-INT-03",
+    "skill": "React",
+    "topic": "Effects & Cleanup",
+    "difficulty": "Intermediate",
+    "question_text": "Why is it important to return a cleanup function (or abort flag) from `useEffect` when fetching data or registering event listeners?",
+    "question_format": "conceptual",
+    "options": [
+      "To prevent memory leaks and avoid stale async responses updating state after unmount or dependency changes",
+      "To force the component to unmount immediately",
+      "To bypass React's virtual DOM",
+      "Because `useEffect` cannot run without a return value"
+    ],
+    "correct_answer": "To prevent memory leaks and avoid stale async responses updating state after unmount or dependency changes",
+    "explanation": "Cleanup functions tear down listeners/timers and cancel stale requests before the next effect or unmount.",
+    "marks": 2,
+    "concept": "Effect lifecycle & race conditions"
+  },
+  {
+    "id": "REACT-ADV-03",
+    "skill": "React",
+    "topic": "Performance Optimization",
+    "difficulty": "Advanced",
+    "question_text": "When should you use `useMemo` or `useCallback` in React?",
+    "question_format": "conceptual",
+    "options": [
+      "When an expensive calculation needs caching or when referential stability is required for memoized child props or effect dependencies",
+      "On every single variable and function in every component",
+      "Instead of `useState` for form inputs",
+      "To make network requests synchronous"
+    ],
+    "correct_answer": "When an expensive calculation needs caching or when referential stability is required for memoized child props or effect dependencies",
+    "explanation": "Overusing memoization adds memory/comparison overhead; apply it where profiling or referential equality justifies it.",
+    "marks": 3,
+    "concept": "Memoization trade-offs"
+  },
+  {
+    "id": "STAT-BEG-02",
+    "skill": "Statistics",
+    "topic": "Spread & Variance",
+    "difficulty": "Beginner",
+    "question_text": "What does standard deviation measure in a dataset?",
+    "question_format": "mcq",
+    "options": [
+      "The average spread or dispersion of data points around the mean",
+      "The middle value when sorted",
+      "The most frequent category",
+      "The total number of rows"
+    ],
+    "correct_answer": "The average spread or dispersion of data points around the mean",
+    "explanation": "Standard deviation is the square root of variance and quantifies how tightly values cluster around the mean.",
+    "marks": 1,
+    "concept": "Measures of dispersion"
+  },
+  {
+    "id": "STAT-INT-03",
+    "skill": "Statistics",
+    "topic": "Sampling & CLT",
+    "difficulty": "Intermediate",
+    "question_text": "What does the Central Limit Theorem (CLT) state?",
+    "question_format": "conceptual",
+    "options": [
+      "For sufficiently large sample sizes, the sampling distribution of the sample mean approaches a normal distribution regardless of the population's shape",
+      "Every dataset is normally distributed",
+      "Increasing sample size increases variance",
+      "Mean and median are always equal"
+    ],
+    "correct_answer": "For sufficiently large sample sizes, the sampling distribution of the sample mean approaches a normal distribution regardless of the population's shape",
+    "explanation": "CLT underpins confidence intervals and hypothesis tests for sample means.",
+    "marks": 2,
+    "concept": "Central Limit Theorem"
+  },
+  {
+    "id": "STAT-ADV-03",
+    "skill": "Statistics",
+    "topic": "Bayesian Inference",
+    "difficulty": "Advanced",
+    "question_text": "In Bayesian inference, how does the posterior distribution relate to the prior and likelihood?",
+    "question_format": "conceptual",
+    "options": [
+      "Posterior is proportional to Prior multiplied by Likelihood",
+      "Posterior equals Prior minus Likelihood",
+      "Likelihood is ignored once a prior is chosen",
+      "Prior is always 0.5"
+    ],
+    "correct_answer": "Posterior is proportional to Prior multiplied by Likelihood",
+    "explanation": "Bayes' theorem updates prior beliefs with observed data likelihood to yield the posterior distribution.",
+    "marks": 3,
+    "concept": "Bayes' theorem"
+  }
+]
